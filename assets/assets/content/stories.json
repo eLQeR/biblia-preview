@@ -1,0 +1,3457 @@
+{
+ "version": 1,
+ "numbering": "english",
+ "about": "The Life of Jesus in 40 stories, in Gospel order. Each story: a short retelling in plain words, the key verse (text comes from the bundled Bible), a question for the heart, the chapter to read and the place. Checked by test/content/stories_test.dart.",
+ "languages": [
+  "en",
+  "uk",
+  "pl",
+  "ru",
+  "fr",
+  "de",
+  "es",
+  "pt"
+ ],
+ "stories": [
+  {
+   "id": "annunciation",
+   "number": 1,
+   "ref": "LUK 1:38",
+   "chapter": "LUK 1",
+   "title": {
+    "en": "The angel comes to Mary",
+    "uk": "Ангел приходить до Марії",
+    "pl": "Anioł przychodzi do Maryi",
+    "ru": "Ангел приходит к Марии",
+    "fr": "L’ange vient chez Marie",
+    "de": "Der Engel kommt zu Maria",
+    "es": "El ángel viene a María",
+    "pt": "O anjo vem a Maria"
+   },
+   "place": {
+    "en": "Nazareth",
+    "uk": "Назарет",
+    "pl": "Nazaret",
+    "ru": "Назарет",
+    "fr": "Nazareth",
+    "de": "Nazareth",
+    "es": "Nazaret",
+    "pt": "Nazaré"
+   },
+   "lines": {
+    "en": [
+     "In the town of Nazareth, God sent the angel Gabriel to a young woman named Mary.",
+     "He told her she would have a son and name him Jesus, the Son of the Most High.",
+     "Mary asked how this could be, and the angel said the Holy Spirit would come upon her.",
+     "Mary gave herself to God’s will and said yes."
+    ],
+    "uk": [
+     "У місті Назарет Бог послав ангела Гавриїла до молодої дівчини на ім’я Марія.",
+     "Він сказав їй, що вона народить Сина й дасть Йому ім’я Ісус — Син Всевишнього.",
+     "Марія спитала, як це станеться, і ангел відповів, що на неї зійде Дух Святий.",
+     "Марія віддала себе Божій волі й сказала «так»."
+    ],
+    "pl": [
+     "W Nazarecie Bóg posłał anioła Gabriela do młodej dziewczyny imieniem Maria.",
+     "Anioł powiedział jej, że urodzi syna i nada Mu imię Jezus, Syn Najwyższego.",
+     "Maria zapytała, jak to możliwe, a anioł odpowiedział, że zstąpi na nią Duch Święty.",
+     "Maria powierzyła się woli Bożej i powiedziała „tak”."
+    ],
+    "ru": [
+     "В городе Назарете Бог послал ангела Гавриила к молодой девушке по имени Мария.",
+     "Ангел сказал, что у неё будет Сын и она назовёт его Иисусом, Сыном Всевышнего.",
+     "Мария спросила, как это возможно, и ангел ответил, что на неё сойдёт Дух Святой.",
+     "Мария предала себя воле Божьей и сказала «да»."
+    ],
+    "fr": [
+     "Dans la ville de Nazareth, Dieu envoya l’ange Gabriel auprès d’une jeune femme nommée Marie.",
+     "Il lui annonça qu’elle aurait un fils, qu’elle appellerait Jésus, le Fils du Très-Haut.",
+     "Marie demanda comment cela serait possible, et l’ange répondit que l’Esprit Saint viendrait sur elle.",
+     "Marie s’en remit à la volonté de Dieu et dit oui."
+    ],
+    "de": [
+     "In der Stadt Nazareth sandte Gott den Engel Gabriel zu einer jungen Frau namens Maria.",
+     "Er sagte ihr, sie werde einen Sohn bekommen und ihn Jesus nennen, den Sohn des Höchsten.",
+     "Maria fragte, wie das geschehen solle, und der Engel sagte, der Heilige Geist werde über sie kommen.",
+     "Maria vertraute sich Gottes Willen an und sagte Ja."
+    ],
+    "es": [
+     "En el pueblo de Nazaret, Dios envió al ángel Gabriel a una joven llamada María.",
+     "Le dijo que tendría un hijo, que se llamaría Jesús y sería el Hijo del Altísimo.",
+     "María preguntó cómo podía ser eso, y el ángel dijo que el Espíritu Santo vendría sobre ella.",
+     "María se entregó a la voluntad de Dios y dijo que sí."
+    ],
+    "pt": [
+     "Na cidade de Nazaré, Deus enviou o anjo Gabriel a uma jovem chamada Maria.",
+     "Ele disse que ela teria um filho e lhe daria o nome de Jesus, o Filho do Altíssimo.",
+     "Maria perguntou como isso seria possível, e o anjo disse que o Espírito Santo viria sobre ela.",
+     "Maria entregou-se à vontade de Deus e disse sim."
+    ]
+   },
+   "question": {
+    "en": "Where is God asking for your “yes” today?",
+    "uk": "Де Бог просить у вас сьогодні «так»?",
+    "pl": "Gdzie Bóg prosi dziś o twoje „tak”?",
+    "ru": "Где Бог просит у вас сегодня «да»?",
+    "fr": "Où Dieu attend-il votre « oui » aujourd’hui ?",
+    "de": "Wo bittet Gott heute um dein „Ja“?",
+    "es": "¿Dónde te está pidiendo Dios hoy tu «sí»?",
+    "pt": "Onde Deus está pedindo o seu “sim” hoje?"
+   }
+  },
+  {
+   "id": "nativity",
+   "number": 2,
+   "ref": "LUK 2:11",
+   "chapter": "LUK 2",
+   "title": {
+    "en": "Jesus is born in Bethlehem",
+    "uk": "Ісус народжується у Віфлеємі",
+    "pl": "Jezus rodzi się w Betlejem",
+    "ru": "Иисус рождается в Вифлееме",
+    "fr": "Jésus naît à Bethléem",
+    "de": "Jesus wird in Bethlehem geboren",
+    "es": "Jesús nace en Belén",
+    "pt": "Jesus nasce em Belém"
+   },
+   "place": {
+    "en": "Bethlehem",
+    "uk": "Віфлеєм",
+    "pl": "Betlejem",
+    "ru": "Вифлеем",
+    "fr": "Bethléem",
+    "de": "Bethlehem",
+    "es": "Belén",
+    "pt": "Belém"
+   },
+   "lines": {
+    "en": [
+     "Joseph and Mary travelled to Bethlehem, and there was no room for them in the inn.",
+     "Mary gave birth to her son, wrapped him in cloths and laid him in a manger.",
+     "That night an angel brought shepherds in the fields good news of great joy.",
+     "The shepherds hurried to find the child and went home praising God."
+    ],
+    "uk": [
+     "Йосип і Марія прийшли до Віфлеєма, але в заїзді для них не знайшлося місця.",
+     "Марія народила Сина, сповила Його й поклала в яслах.",
+     "Тієї ночі ангел приніс пастухам у полі добру вістку про велику радість.",
+     "Пастухи поспішили знайти Дитя й повернулися додому, славлячи Бога."
+    ],
+    "pl": [
+     "Józef i Maria udali się do Betlejem, ale w gospodzie nie było dla nich miejsca.",
+     "Maria urodziła swojego syna, owinęła Go w pieluszki i położyła w żłobie.",
+     "Tej nocy anioł przyniósł pasterzom na polu dobrą nowinę o wielkiej radości.",
+     "Pasterze pospieszyli, by odnaleźć dziecko, i wrócili do domu, chwaląc Boga."
+    ],
+    "ru": [
+     "Иосиф и Мария пришли в Вифлеем, и для них не нашлось места в гостинице.",
+     "Мария родила Сына, спеленала его и положила в ясли.",
+     "В ту ночь ангел принёс пастухам в поле благую весть о великой радости.",
+     "Пастухи поспешили найти Младенца и вернулись домой, славя Бога."
+    ],
+    "fr": [
+     "Joseph et Marie allèrent à Bethléem, et il n’y avait pas de place pour eux à l’auberge.",
+     "Marie mit au monde son fils, l’enveloppa de langes et le coucha dans une crèche.",
+     "Cette nuit-là, un ange apporta aux bergers, dans les champs, une bonne nouvelle, une grande joie.",
+     "Les bergers se hâtèrent de trouver l’enfant, puis rentrèrent chez eux en louant Dieu."
+    ],
+    "de": [
+     "Josef und Maria reisten nach Bethlehem, und in der Herberge war kein Platz für sie.",
+     "Maria gebar ihren Sohn, wickelte ihn in Windeln und legte ihn in eine Krippe.",
+     "In jener Nacht brachte ein Engel den Hirten auf dem Feld eine Nachricht von großer Freude.",
+     "Die Hirten eilten zu dem Kind und kehrten heim und lobten Gott."
+    ],
+    "es": [
+     "José y María viajaron a Belén, y no hubo lugar para ellos en la posada.",
+     "María dio a luz a su hijo, lo envolvió en pañales y lo acostó en un pesebre.",
+     "Esa noche, un ángel llevó a unos pastores del campo una buena noticia de gran alegría.",
+     "Los pastores fueron de prisa a buscar al niño y volvieron a casa alabando a Dios."
+    ],
+    "pt": [
+     "José e Maria viajaram até Belém, e não havia lugar para eles na hospedaria.",
+     "Maria deu à luz seu filho, envolveu-o em panos e o deitou numa manjedoura.",
+     "Naquela noite, um anjo trouxe aos pastores nos campos uma boa notícia de grande alegria.",
+     "Os pastores foram depressa encontrar o menino e voltaram para casa louvando a Deus."
+    ]
+   },
+   "question": {
+    "en": "God came to us small and poor. What does that tell you about how he comes to you?",
+    "uk": "Бог прийшов до нас маленьким і вбогим. Що це говорить вам про те, як Він приходить до вас?",
+    "pl": "Bóg przyszedł do nas mały i ubogi. Co to mówi o tym, jak przychodzi do ciebie?",
+    "ru": "Бог пришёл к нам маленьким и бедным. Что это говорит о том, как он приходит к вам?",
+    "fr": "Dieu est venu à nous petit et pauvre. Que vous dit cela de sa façon de venir à vous ?",
+    "de": "Gott kam klein und arm zu uns. Was sagt dir das darüber, wie er zu dir kommt?",
+    "es": "Dios vino a nosotros pequeño y pobre. ¿Qué te dice eso de cómo viene a ti?",
+    "pt": "Deus veio até nós pequeno e pobre. O que isso diz a você sobre como ele vem até você?"
+   }
+  },
+  {
+   "id": "magi",
+   "number": 3,
+   "ref": "MAT 2:11",
+   "chapter": "MAT 2",
+   "title": {
+    "en": "The wise men find the child",
+    "uk": "Мудреці знаходять Дитя",
+    "pl": "Mędrcy odnajdują dziecko",
+    "ru": "Волхвы находят Младенца",
+    "fr": "Les mages trouvent l’enfant",
+    "de": "Die Weisen finden das Kind",
+    "es": "Los sabios encuentran al niño",
+    "pt": "Os magos encontram o menino"
+   },
+   "place": {
+    "en": "Bethlehem",
+    "uk": "Віфлеєм",
+    "pl": "Betlejem",
+    "ru": "Вифлеем",
+    "fr": "Bethléem",
+    "de": "Bethlehem",
+    "es": "Belén",
+    "pt": "Belém"
+   },
+   "lines": {
+    "en": [
+     "Wise men from the east followed a star to Jerusalem, looking for the newborn king.",
+     "The star led them on to Bethlehem and stopped over the place where the child was.",
+     "They knelt and worshipped him, and gave him gold, frankincense and myrrh.",
+     "Warned in a dream, they went home by another way."
+    ],
+    "uk": [
+     "Мудреці зі Сходу пішли за зіркою до Єрусалима, шукаючи новонародженого царя.",
+     "Зірка повела їх далі до Віфлеєма й зупинилася над місцем, де було Дитя.",
+     "Вони впали ниць, поклонилися Йому й піднесли дари: золото, ладан і смирну.",
+     "Попереджені уві сні, вони повернулися додому іншою дорогою."
+    ],
+    "pl": [
+     "Mędrcy ze Wschodu poszli za gwiazdą do Jerozolimy, szukając nowo narodzonego króla.",
+     "Gwiazda zaprowadziła ich dalej, do Betlejem, i zatrzymała się nad miejscem, gdzie było dziecko.",
+     "Upadli na kolana, oddali Mu pokłon i ofiarowali złoto, kadzidło i mirrę.",
+     "Ostrzeżeni we śnie, wrócili do domu inną drogą."
+    ],
+    "ru": [
+     "Мудрецы с востока шли за звездой в Иерусалим, ища новорождённого царя.",
+     "Звезда повела их дальше, в Вифлеем, и остановилась над местом, где был Младенец.",
+     "Они пали ниц, поклонились ему и принесли ему в дар золото, ладан и смирну.",
+     "Предупреждённые во сне, они вернулись домой другой дорогой."
+    ],
+    "fr": [
+     "Des mages venus de l’Orient suivirent une étoile jusqu’à Jérusalem, à la recherche du roi qui venait de naître.",
+     "L’étoile les conduisit ensuite à Bethléem et s’arrêta au-dessus du lieu où se trouvait l’enfant.",
+     "Ils se prosternèrent devant lui et lui offrirent de l’or, de l’encens et de la myrrhe.",
+     "Avertis en songe, ils rentrèrent chez eux par un autre chemin."
+    ],
+    "de": [
+     "Weise aus dem Osten folgten einem Stern nach Jerusalem und suchten den neugeborenen König.",
+     "Der Stern führte sie weiter nach Bethlehem und blieb über dem Ort stehen, wo das Kind war.",
+     "Sie fielen nieder und beteten es an und schenkten ihm Gold, Weihrauch und Myrrhe.",
+     "Im Traum gewarnt, zogen sie auf einem anderen Weg heim."
+    ],
+    "es": [
+     "Unos sabios de Oriente siguieron una estrella hasta Jerusalén, buscando al rey recién nacido.",
+     "La estrella los guió hasta Belén y se detuvo sobre el lugar donde estaba el niño.",
+     "Se arrodillaron, lo adoraron y le ofrecieron oro, incienso y mirra.",
+     "Advertidos en sueños, regresaron a su tierra por otro camino."
+    ],
+    "pt": [
+     "Magos do Oriente seguiram uma estrela até Jerusalém, procurando o rei recém-nascido.",
+     "A estrela os conduziu até Belém e parou sobre o lugar onde estava o menino.",
+     "Eles se ajoelharam e o adoraram, e lhe deram ouro, incenso e mirra.",
+     "Avisados em sonho, voltaram para casa por outro caminho."
+    ]
+   },
+   "question": {
+    "en": "What gift could you bring to Jesus today?",
+    "uk": "Який дар ви можете сьогодні принести Ісусові?",
+    "pl": "Jaki dar możesz dziś przynieść Jezusowi?",
+    "ru": "Какой дар вы можете принести Иисусу сегодня?",
+    "fr": "Quel cadeau pourriez-vous apporter à Jésus aujourd’hui ?",
+    "de": "Welches Geschenk könntest du heute Jesus bringen?",
+    "es": "¿Qué regalo podrías llevarle hoy a Jesús?",
+    "pt": "Que presente você poderia levar a Jesus hoje?"
+   }
+  },
+  {
+   "id": "simeon",
+   "number": 4,
+   "ref": "LUK 2:30",
+   "chapter": "LUK 2",
+   "title": {
+    "en": "Simeon holds the child",
+    "uk": "Симеон тримає Дитя",
+    "pl": "Symeon trzyma dziecko",
+    "ru": "Симеон берёт Младенца на руки",
+    "fr": "Siméon prend l’enfant dans ses bras",
+    "de": "Simeon hält das Kind",
+    "es": "Simeón toma al niño en brazos",
+    "pt": "Simeão segura o menino"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "As the Law required, Mary and Joseph brought the baby Jesus to the Temple in Jerusalem.",
+     "An old man named Simeon had been promised that he would see the Lord’s Christ before he died.",
+     "He took the child in his arms and blessed God, ready now to depart in peace.",
+     "The prophetess Anna also gave thanks and spoke of him to all who were waiting."
+    ],
+    "uk": [
+     "Як вимагав Закон, Марія та Йосип принесли маленького Ісуса до храму в Єрусалимі.",
+     "Старому Симеонові було обіцяно, що він побачить Христа Господнього, перш ніж помре.",
+     "Він узяв Дитя на руки й віддав хвалу Богові, готовий тепер відійти з миром.",
+     "Пророчиця Анна теж дякувала Богові й розповідала про Нього всім, хто чекав."
+    ],
+    "pl": [
+     "Zgodnie z Prawem Maria i Józef przynieśli małego Jezusa do świątyni w Jerozolimie.",
+     "Starszy człowiek imieniem Symeon usłyszał obietnicę, że przed śmiercią zobaczy Pomazańca Pańskiego.",
+     "Wziął dziecko na ręce i błogosławił Boga, gotów teraz odejść w pokoju.",
+     "Prorokini Anna również dziękowała Bogu i mówiła o Nim wszystkim, którzy czekali."
+    ],
+    "ru": [
+     "Как велел Закон, Мария и Иосиф принесли Младенца Иисуса в храм в Иерусалиме.",
+     "Старцу Симеону было обещано, что он увидит Христа Господня прежде, чем умрёт.",
+     "Он взял Младенца на руки и благословил Бога, готовый теперь уйти с миром.",
+     "Пророчица Анна тоже возблагодарила Бога и говорила о нём всем, кто ждал."
+    ],
+    "fr": [
+     "Comme la Loi le demandait, Marie et Joseph portèrent le petit Jésus au Temple de Jérusalem.",
+     "Un vieil homme nommé Siméon avait reçu la promesse qu’il verrait le Christ du Seigneur avant de mourir.",
+     "Il prit l’enfant dans ses bras et bénit Dieu, prêt désormais à partir en paix.",
+     "La prophétesse Anne rendit grâce, elle aussi, et parla de lui à tous ceux qui attendaient."
+    ],
+    "de": [
+     "Wie das Gesetz es verlangte, brachten Maria und Josef das Jesuskind in den Tempel nach Jerusalem.",
+     "Ein alter Mann namens Simeon hatte die Zusage erhalten, den Christus des Herrn zu sehen, bevor er sterbe.",
+     "Er nahm das Kind auf die Arme und lobte Gott, nun bereit, in Frieden zu gehen.",
+     "Auch die Prophetin Hanna dankte Gott und sprach von ihm zu allen, die warteten."
+    ],
+    "es": [
+     "Como mandaba la Ley, María y José llevaron al niño Jesús al Templo de Jerusalén.",
+     "A un anciano llamado Simeón se le había prometido que vería al Cristo del Señor antes de morir.",
+     "Tomó al niño en sus brazos y bendijo a Dios, listo ya para partir en paz.",
+     "También la profetisa Ana dio gracias y habló de él a todos los que esperaban."
+    ],
+    "pt": [
+     "Como a Lei mandava, Maria e José levaram o menino Jesus ao Templo, em Jerusalém.",
+     "Um homem idoso chamado Simeão havia recebido a promessa de que veria o Cristo do Senhor antes de morrer.",
+     "Ele tomou o menino nos braços e bendisse a Deus, pronto agora para partir em paz.",
+     "A profetisa Ana também deu graças e falou dele a todos que esperavam."
+    ]
+   },
+   "question": {
+    "en": "Simeon waited his whole life. What are you waiting for God to do?",
+    "uk": "Симеон чекав усе життя. Чого ви чекаєте від Бога?",
+    "pl": "Symeon czekał przez całe życie. Na jakie działanie Boga czekasz ty?",
+    "ru": "Симеон ждал всю жизнь. Чего вы ждёте от Бога?",
+    "fr": "Siméon a attendu toute sa vie. Qu’attendez-vous que Dieu fasse ?",
+    "de": "Simeon wartete sein ganzes Leben. Worauf wartest du, dass Gott es tut?",
+    "es": "Simeón esperó toda su vida. ¿Qué esperas tú que Dios haga?",
+    "pt": "Simeão esperou a vida inteira. O que você espera que Deus faça?"
+   }
+  },
+  {
+   "id": "temple-boy",
+   "number": 5,
+   "ref": "LUK 2:49",
+   "chapter": "LUK 2",
+   "title": {
+    "en": "The boy Jesus in the Temple",
+    "uk": "Хлопчик Ісус у храмі",
+    "pl": "Chłopiec Jezus w świątyni",
+    "ru": "Отрок Иисус в храме",
+    "fr": "L’enfant Jésus au Temple",
+    "de": "Der zwölfjährige Jesus im Tempel",
+    "es": "El niño Jesús en el Templo",
+    "pt": "O menino Jesus no Templo"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "When Jesus was twelve, his family went up to Jerusalem for the Passover.",
+     "On the way home, Mary and Joseph found he was not with them and searched for three days.",
+     "They found him in the Temple, listening to the teachers and asking them questions.",
+     "He said he had to be in his Father’s house, then went home with them and obeyed them."
+    ],
+    "uk": [
+     "Коли Ісусові було дванадцять років, Його родина пішла до Єрусалима на Пасху.",
+     "Дорогою назад Марія та Йосип побачили, що Його з ними немає, і три дні шукали Його.",
+     "Вони знайшли Його в храмі: Він слухав учителів і ставив їм запитання.",
+     "Він сказав, що мусить бути в домі Свого Отця, а потім пішов з ними додому й слухався їх."
+    ],
+    "pl": [
+     "Gdy Jezus miał dwanaście lat, Jego rodzina poszła do Jerozolimy na Paschę.",
+     "W drodze powrotnej Maria i Józef spostrzegli, że Go z nimi nie ma, i szukali Go przez trzy dni.",
+     "Znaleźli Go w świątyni, gdy słuchał nauczycieli i zadawał im pytania.",
+     "Powiedział, że musi być w domu swego Ojca, po czym wrócił z nimi do domu i był im posłuszny."
+    ],
+    "ru": [
+     "Когда Иисусу было двенадцать лет, семья пошла в Иерусалим на праздник Пасхи.",
+     "На обратном пути Мария и Иосиф увидели, что его нет с ними, и искали его три дня.",
+     "Они нашли его в храме: он слушал учителей и задавал им вопросы.",
+     "Он сказал, что должен быть в доме своего Отца, а потом пошёл с ними домой и был им послушен."
+    ],
+    "fr": [
+     "Quand Jésus eut douze ans, sa famille monta à Jérusalem pour la Pâque.",
+     "Au retour, Marie et Joseph s’aperçurent qu’il n’était pas avec eux et le cherchèrent pendant trois jours.",
+     "Ils le trouvèrent au Temple, écoutant les maîtres et leur posant des questions.",
+     "Il dit qu’il devait être dans la maison de son Père, puis il rentra avec eux et leur obéit."
+    ],
+    "de": [
+     "Als Jesus zwölf war, ging seine Familie zum Passafest nach Jerusalem hinauf.",
+     "Auf dem Heimweg merkten Maria und Josef, dass er nicht bei ihnen war, und suchten ihn drei Tage lang.",
+     "Sie fanden ihn im Tempel, wo er den Lehrern zuhörte und ihnen Fragen stellte.",
+     "Er sagte, er müsse im Haus seines Vaters sein, ging dann mit ihnen heim und gehorchte ihnen."
+    ],
+    "es": [
+     "Cuando Jesús tenía doce años, su familia subió a Jerusalén para la Pascua.",
+     "De regreso a casa, María y José notaron que no estaba con ellos y lo buscaron durante tres días.",
+     "Lo encontraron en el Templo, escuchando a los maestros y haciéndoles preguntas.",
+     "Él dijo que debía estar en la casa de su Padre; después volvió con ellos y les obedecía."
+    ],
+    "pt": [
+     "Quando Jesus tinha doze anos, sua família subiu a Jerusalém para a Páscoa.",
+     "No caminho de volta, Maria e José perceberam que ele não estava com eles e o procuraram por três dias.",
+     "Encontraram-no no Templo, ouvindo os mestres e fazendo-lhes perguntas.",
+     "Ele disse que precisava estar na casa de seu Pai; depois voltou com eles para casa e lhes obedeceu."
+    ]
+   },
+   "question": {
+    "en": "Where do you look for Jesus when he seems far away?",
+    "uk": "Де ви шукаєте Ісуса, коли Він здається далеким?",
+    "pl": "Gdzie szukasz Jezusa, gdy wydaje się daleko?",
+    "ru": "Где вы ищете Иисуса, когда он кажется далёким?",
+    "fr": "Où cherchez-vous Jésus quand il vous semble loin ?",
+    "de": "Wo suchst du Jesus, wenn er dir fern scheint?",
+    "es": "¿Dónde buscas a Jesús cuando lo sientes lejos?",
+    "pt": "Onde você procura Jesus quando ele parece distante?"
+   }
+  },
+  {
+   "id": "baptism",
+   "number": 6,
+   "ref": "MAT 3:17",
+   "chapter": "MAT 3",
+   "title": {
+    "en": "The baptism in the Jordan",
+    "uk": "Хрещення в Йордані",
+    "pl": "Chrzest w Jordanie",
+    "ru": "Крещение в Иордане",
+    "fr": "Le baptême dans le Jourdain",
+    "de": "Die Taufe im Jordan",
+    "es": "El bautismo en el Jordán",
+    "pt": "O batismo no Jordão"
+   },
+   "place": {
+    "en": "Jordan River",
+    "uk": "Річка Йордан",
+    "pl": "Rzeka Jordan",
+    "ru": "Река Иордан",
+    "fr": "Le Jourdain",
+    "de": "Am Jordan",
+    "es": "Río Jordán",
+    "pt": "Rio Jordão"
+   },
+   "lines": {
+    "en": [
+     "John was baptising people in the Jordan River and calling them to repent.",
+     "Jesus came to be baptised, and John said he needed to be baptised by Jesus instead.",
+     "As Jesus came up out of the water, the heavens opened and the Spirit came down like a dove.",
+     "A voice from heaven called him the beloved Son, with whom the Father is well pleased."
+    ],
+    "uk": [
+     "Іван хрестив людей у річці Йордан і закликав їх до покаяння.",
+     "Ісус прийшов охреститися, а Іван сказав, що це йому самому потрібно хреститися від Ісуса.",
+     "Коли Ісус виходив із води, небеса відкрилися, і Дух зійшов на Нього, мов голуб.",
+     "Голос із небес назвав Його улюбленим Сином, у Якому Отець має Своє благовоління."
+    ],
+    "pl": [
+     "Jan chrzcił ludzi w rzece Jordan i wzywał ich do nawrócenia.",
+     "Jezus przyszedł, by przyjąć chrzest, a Jan powiedział, że to on potrzebuje chrztu od Jezusa.",
+     "Gdy Jezus wyszedł z wody, niebo się otworzyło i Duch zstąpił na Niego jak gołębica.",
+     "Głos z nieba nazwał Go umiłowanym Synem, w którym Ojciec ma upodobanie."
+    ],
+    "ru": [
+     "Иоанн крестил людей в реке Иордан и призывал их к покаянию.",
+     "Иисус пришёл креститься, и Иоанн сказал, что это ему самому нужно креститься от Иисуса.",
+     "Когда Иисус вышел из воды, небеса отверзлись, и Дух сошёл на него, как голубь.",
+     "Голос с небес назвал его возлюбленным Сыном, в котором Отцу благоволение."
+    ],
+    "fr": [
+     "Jean baptisait dans le Jourdain et appelait les gens à se convertir.",
+     "Jésus vint pour être baptisé, et Jean dit que c’était lui qui avait besoin d’être baptisé par Jésus.",
+     "Quand Jésus sortit de l’eau, les cieux s’ouvrirent et l’Esprit descendit sur lui comme une colombe.",
+     "Une voix venue du ciel l’appela le Fils bien-aimé, qui comble le Père de joie."
+    ],
+    "de": [
+     "Johannes taufte Menschen im Jordan und rief sie zur Umkehr.",
+     "Jesus kam, um sich taufen zu lassen, und Johannes sagte, er selbst müsse von Jesus getauft werden.",
+     "Als Jesus aus dem Wasser stieg, öffnete sich der Himmel, und der Geist kam wie eine Taube herab.",
+     "Eine Stimme aus dem Himmel nannte ihn den geliebten Sohn, an dem der Vater Freude hat."
+    ],
+    "es": [
+     "Juan bautizaba a la gente en el río Jordán y la llamaba a arrepentirse.",
+     "Jesús llegó para ser bautizado, y Juan dijo que era él quien necesitaba ser bautizado por Jesús.",
+     "Al salir Jesús del agua, los cielos se abrieron y el Espíritu bajó como una paloma.",
+     "Una voz del cielo lo llamó el Hijo amado, en quien el Padre se complace."
+    ],
+    "pt": [
+     "João batizava as pessoas no rio Jordão e as chamava ao arrependimento.",
+     "Jesus veio para ser batizado, e João disse que era ele quem precisava ser batizado por Jesus.",
+     "Quando Jesus saiu da água, os céus se abriram e o Espírito desceu como uma pomba.",
+     "Uma voz do céu o chamou de Filho amado, em quem o Pai se agrada."
+    ]
+   },
+   "question": {
+    "en": "What would change if you knew, deep down, that the Father loves you?",
+    "uk": "Що змінилося б, якби ви глибоко в серці знали, що Отець вас любить?",
+    "pl": "Co by się zmieniło, gdyby w głębi serca było dla ciebie pewne, że Ojciec cię kocha?",
+    "ru": "Что изменилось бы в вашей жизни, если бы вы по-настоящему поверили, что Отец вас любит?",
+    "fr": "Qu’est-ce qui changerait si vous saviez, tout au fond de vous, que le Père vous aime ?",
+    "de": "Was würde sich ändern, wenn du tief im Herzen wüsstest, dass der Vater dich liebt?",
+    "es": "¿Qué cambiaría si supieras, en lo más hondo, que el Padre te ama?",
+    "pt": "O que mudaria se você soubesse, bem no fundo, que o Pai ama você?"
+   }
+  },
+  {
+   "id": "temptation",
+   "number": 7,
+   "ref": "MAT 4:4",
+   "chapter": "MAT 4",
+   "title": {
+    "en": "Tempted in the wilderness",
+    "uk": "Спокуса в пустелі",
+    "pl": "Kuszony na pustyni",
+    "ru": "Искушение в пустыне",
+    "fr": "Tenté dans le désert",
+    "de": "In der Wüste versucht",
+    "es": "Tentado en el desierto",
+    "pt": "Tentado no deserto"
+   },
+   "place": {
+    "en": "Judean wilderness",
+    "uk": "Юдейська пустеля",
+    "pl": "Pustynia Judzka",
+    "ru": "Иудейская пустыня",
+    "fr": "Désert de Judée",
+    "de": "Wüste Judäas",
+    "es": "Desierto de Judea",
+    "pt": "Deserto da Judeia"
+   },
+   "lines": {
+    "en": [
+     "The Spirit led Jesus into the wilderness, where he fasted forty days and was hungry.",
+     "The devil tempted him to turn stones into bread, to put God to the test, and to bow down for the kingdoms of the world.",
+     "Each time, Jesus answered with the word of God from Scripture.",
+     "The devil left him, and angels came and served him."
+    ],
+    "uk": [
+     "Дух повів Ісуса в пустелю, де Він постив сорок днів і зголоднів.",
+     "Диявол спокушав Його перетворити каміння на хліб, випробувати Бога й вклонитися йому заради царств світу.",
+     "Щоразу Ісус відповідав словом Божим із Писання.",
+     "Диявол відступив від Нього, і прийшли ангели та служили Йому."
+    ],
+    "pl": [
+     "Duch zaprowadził Jezusa na pustynię, gdzie przez czterdzieści dni pościł i był głodny.",
+     "Diabeł kusił Go, by zamienił kamienie w chleb, wystawił Boga na próbę i oddał mu pokłon za królestwa świata.",
+     "Za każdym razem Jezus odpowiadał słowem Bożym z Pisma.",
+     "Diabeł odszedł, a aniołowie przystąpili do Jezusa i usługiwali Mu."
+    ],
+    "ru": [
+     "Дух привёл Иисуса в пустыню, где он постился сорок дней и взалкал.",
+     "Дьявол предлагал ему обратить камни в хлеб, испытать Бога и поклониться ему ради всех царств мира.",
+     "Каждый раз Иисус отвечал словом Божьим из Писания.",
+     "Дьявол оставил его, и пришли ангелы и служили ему."
+    ],
+    "fr": [
+     "L’Esprit conduisit Jésus au désert, où il jeûna quarante jours et eut faim.",
+     "Le diable le tenta de changer des pierres en pains, de mettre Dieu à l’épreuve et de se prosterner pour avoir les royaumes du monde.",
+     "Chaque fois, Jésus répondit par la parole de Dieu dans l’Écriture.",
+     "Le diable le quitta, et des anges vinrent le servir."
+    ],
+    "de": [
+     "Der Geist führte Jesus in die Wüste, wo er vierzig Tage fastete und Hunger hatte.",
+     "Der Teufel versuchte ihn, Steine in Brot zu verwandeln, Gott auf die Probe zu stellen und sich für die Reiche der Welt niederzuwerfen.",
+     "Jedes Mal antwortete Jesus mit dem Wort Gottes aus der Schrift.",
+     "Der Teufel ließ von ihm ab, und Engel kamen und dienten ihm."
+    ],
+    "es": [
+     "El Espíritu llevó a Jesús al desierto, donde ayunó cuarenta días y sintió hambre.",
+     "El diablo lo tentó para que convirtiera las piedras en pan, pusiera a Dios a prueba y se postrara ante él a cambio de los reinos del mundo.",
+     "Cada vez, Jesús respondió con la palabra de Dios en la Escritura.",
+     "El diablo lo dejó, y los ángeles se acercaron y lo servían."
+    ],
+    "pt": [
+     "O Espírito levou Jesus ao deserto, onde ele jejuou quarenta dias e teve fome.",
+     "O diabo o tentou a transformar pedras em pão, a pôr Deus à prova e a se curvar diante dele para ganhar os reinos do mundo.",
+     "Todas as vezes, Jesus respondeu com a palavra de Deus nas Escrituras.",
+     "O diabo o deixou, e anjos vieram servi-lo."
+    ]
+   },
+   "question": {
+    "en": "Which word of Scripture could you hold on to when temptation comes?",
+    "uk": "Якого слова з Писання ви можете триматися, коли приходить спокуса?",
+    "pl": "O jakim słowie Pisma możesz pamiętać, gdy przyjdzie pokusa?",
+    "ru": "За какое слово Писания вы можете удержаться, когда придёт искушение?",
+    "fr": "Quelle parole de l’Écriture pourriez-vous retenir quand vient la tentation ?",
+    "de": "An welches Wort der Schrift könntest du dich halten, wenn eine Versuchung kommt?",
+    "es": "¿Qué palabra de la Escritura podrías guardar para cuando llegue la tentación?",
+    "pt": "A qual palavra das Escrituras você poderia se agarrar quando vier a tentação?"
+   }
+  },
+  {
+   "id": "cana",
+   "number": 8,
+   "ref": "JHN 2:5",
+   "chapter": "JHN 2",
+   "title": {
+    "en": "Water into wine at Cana",
+    "uk": "Вода, що стала вином у Кані",
+    "pl": "Woda w wino w Kanie",
+    "ru": "Вода становится вином в Кане",
+    "fr": "L’eau changée en vin à Cana",
+    "de": "Wasser wird zu Wein in Kana",
+    "es": "Del agua al vino en Caná",
+    "pt": "Água transformada em vinho em Caná"
+   },
+   "place": {
+    "en": "Cana in Galilee",
+    "uk": "Кана Галилейська",
+    "pl": "Kana Galilejska",
+    "ru": "Кана Галилейская",
+    "fr": "Cana de Galilée",
+    "de": "Kana in Galiläa",
+    "es": "Caná de Galilea",
+    "pt": "Caná da Galileia"
+   },
+   "lines": {
+    "en": [
+     "Jesus, his mother and his disciples were guests at a wedding in Cana of Galilee.",
+     "The wine ran out, and Mary told the servants to do whatever he told them.",
+     "Jesus had them fill six stone jars with water, and it became the best wine.",
+     "This was his first sign, and his disciples believed in him."
+    ],
+    "uk": [
+     "Ісус, Його мати та учні були гостями на весіллі в Кані Галилейській.",
+     "Вино закінчилося, і Марія сказала слугам робити все, що Він скаже.",
+     "Ісус звелів наповнити водою шість кам’яних глеків, і вона стала найкращим вином.",
+     "Це було Його перше знамення, і учні повірили в Нього."
+    ],
+    "pl": [
+     "Jezus, Jego matka i uczniowie byli gośćmi na weselu w Kanie Galilejskiej.",
+     "Zabrakło wina, a Maria powiedziała sługom, by zrobili wszystko, co On im powie.",
+     "Jezus kazał napełnić wodą sześć kamiennych stągwi i woda stała się najlepszym winem.",
+     "To był Jego pierwszy znak i uczniowie uwierzyli w Niego."
+    ],
+    "ru": [
+     "Иисус, его мать и его ученики были гостями на свадьбе в Кане Галилейской.",
+     "Вино закончилось, и Мария сказала слугам делать всё, что он скажет.",
+     "Иисус велел наполнить водой шесть каменных сосудов, и вода стала лучшим вином.",
+     "Это было первое его знамение, и ученики поверили в него."
+    ],
+    "fr": [
+     "Jésus, sa mère et ses disciples étaient invités à une noce à Cana de Galilée.",
+     "Le vin vint à manquer, et Marie dit aux serviteurs de faire tout ce qu’il leur dirait.",
+     "Jésus leur fit remplir d’eau six jarres de pierre, et l’eau devint le meilleur vin.",
+     "Ce fut son premier signe, et ses disciples crurent en lui."
+    ],
+    "de": [
+     "Jesus, seine Mutter und seine Jünger waren zu einer Hochzeit in Kana in Galiläa eingeladen.",
+     "Der Wein ging aus, und Maria sagte den Dienern, sie sollten tun, was er ihnen sage.",
+     "Jesus ließ sechs steinerne Krüge mit Wasser füllen, und es wurde zum besten Wein.",
+     "Das war sein erstes Zeichen, und seine Jünger glaubten an ihn."
+    ],
+    "es": [
+     "Jesús, su madre y sus discípulos eran invitados a una boda en Caná de Galilea.",
+     "Se acabó el vino, y María dijo a los sirvientes que hicieran lo que él les dijera.",
+     "Jesús mandó llenar de agua seis tinajas de piedra, y el agua se volvió el mejor vino.",
+     "Esta fue su primera señal, y sus discípulos creyeron en él."
+    ],
+    "pt": [
+     "Jesus, sua mãe e seus discípulos estavam convidados para um casamento em Caná da Galileia.",
+     "O vinho acabou, e Maria disse aos servos que fizessem tudo o que ele mandasse.",
+     "Jesus mandou encher seis talhas de pedra com água, e ela se tornou o melhor vinho.",
+     "Foi o seu primeiro sinal, e seus discípulos creram nele."
+    ]
+   },
+   "question": {
+    "en": "What has run out in your life that you could bring to Jesus?",
+    "uk": "Що закінчилося у вашому житті? Ви можете принести це Ісусові.",
+    "pl": "Czego zabrakło w twoim życiu, a co możesz przynieść Jezusowi?",
+    "ru": "Что закончилось в вашей жизни и что вы можете принести Иисусу?",
+    "fr": "Qu’est-ce qui manque dans votre vie et que vous pourriez apporter à Jésus ?",
+    "de": "Was ist in deinem Leben ausgegangen, das du zu Jesus bringen könntest?",
+    "es": "¿Qué se ha acabado en tu vida y podrías llevarle a Jesús?",
+    "pt": "O que acabou na sua vida e você poderia levar a Jesus?"
+   }
+  },
+  {
+   "id": "nicodemus",
+   "number": 9,
+   "ref": "JHN 3:16",
+   "chapter": "JHN 3",
+   "title": {
+    "en": "Nicodemus comes at night",
+    "uk": "Никодим приходить уночі",
+    "pl": "Nikodem przychodzi nocą",
+    "ru": "Никодим приходит ночью",
+    "fr": "Nicodème vient de nuit",
+    "de": "Nikodemus kommt bei Nacht",
+    "es": "Nicodemo viene de noche",
+    "pt": "Nicodemos vem de noite"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Nicodemus, a teacher of Israel, came to Jesus by night with his questions.",
+     "Jesus told him that no one can see the Kingdom of God unless he is born again, from above.",
+     "He spoke of the Spirit, who moves like the wind: unseen, yet real.",
+     "And he told him how much God loves the world: he gave his only Son."
+    ],
+    "uk": [
+     "Никодим, учитель Ізраїлю, прийшов до Ісуса вночі зі своїми запитаннями.",
+     "Ісус сказав йому, що ніхто не побачить Царства Божого, якщо не народиться знову, звище.",
+     "Він говорив про Духа, Який рухається, мов вітер: невидимий, але справжній.",
+     "І сказав, як сильно Бог любить світ: Він віддав Свого єдиного Сина."
+    ],
+    "pl": [
+     "Nikodem, nauczyciel w Izraelu, przyszedł do Jezusa nocą ze swoimi pytaniami.",
+     "Jezus powiedział mu, że nikt nie ujrzy królestwa Bożego, jeśli nie narodzi się na nowo, z wysoka.",
+     "Mówił o Duchu, który porusza się jak wiatr: niewidzialny, a jednak prawdziwy.",
+     "I powiedział mu, jak bardzo Bóg kocha świat: dał swojego jedynego Syna."
+    ],
+    "ru": [
+     "Никодим, учитель Израиля, пришёл к Иисусу ночью со своими вопросами.",
+     "Иисус сказал ему, что никто не увидит Царства Божьего, если не родится свыше.",
+     "Он говорил о Духе, который дышит, как ветер: его не видно, но он действует.",
+     "И сказал ему, как сильно Бог любит мир: он отдал своего единственного Сына."
+    ],
+    "fr": [
+     "Nicodème, un maître d’Israël, vint trouver Jésus de nuit avec ses questions.",
+     "Jésus lui dit que nul ne peut voir le royaume de Dieu s’il ne naît d’en haut.",
+     "Il parla de l’Esprit, qui souffle comme le vent : on ne le voit pas, et pourtant il est bien réel.",
+     "Et il lui dit combien Dieu aime le monde : il a donné son Fils unique."
+    ],
+    "de": [
+     "Nikodemus, ein Lehrer Israels, kam bei Nacht mit seinen Fragen zu Jesus.",
+     "Jesus sagte ihm, niemand könne das Reich Gottes sehen, wenn er nicht von neuem geboren werde, von oben.",
+     "Er sprach vom Geist, der weht wie der Wind: unsichtbar und doch wirklich.",
+     "Und er sagte ihm, wie sehr Gott die Welt liebt: Er gab seinen einzigen Sohn."
+    ],
+    "es": [
+     "Nicodemo, un maestro de Israel, fue de noche a ver a Jesús con sus preguntas.",
+     "Jesús le dijo que nadie puede ver el reino de Dios si no nace de nuevo, de lo alto.",
+     "Le habló del Espíritu, que se mueve como el viento: no se ve, pero es real.",
+     "Y le dijo cuánto ama Dios al mundo: entregó a su Hijo único."
+    ],
+    "pt": [
+     "Nicodemos, um mestre de Israel, foi de noite até Jesus com as suas perguntas.",
+     "Jesus lhe disse que ninguém pode ver o Reino de Deus sem nascer de novo, do alto.",
+     "Falou do Espírito, que se move como o vento: invisível, mas real.",
+     "E lhe contou quanto Deus ama o mundo: deu o seu Filho único."
+    ]
+   },
+   "question": {
+    "en": "What question would you bring to Jesus if you came to him tonight?",
+    "uk": "Із яким запитанням до Ісуса вам хотілося б прийти цієї ночі?",
+    "pl": "Z jakim pytaniem przyszedłbyś do Jezusa, gdybyś przyszedł do Niego tej nocy?",
+    "ru": "С каким вопросом вы пришли бы к Иисусу этой ночью?",
+    "fr": "Quelle question apporteriez-vous à Jésus si vous veniez le voir cette nuit ?",
+    "de": "Welche Frage würdest du Jesus stellen, wenn du heute Nacht zu ihm kämst?",
+    "es": "¿Qué pregunta le llevarías a Jesús si fueras a verlo esta noche?",
+    "pt": "Que pergunta você levaria a Jesus se fosse até ele esta noite?"
+   }
+  },
+  {
+   "id": "samaritan-woman",
+   "number": 10,
+   "ref": "JHN 4:14",
+   "chapter": "JHN 4",
+   "title": {
+    "en": "The woman at the well",
+    "uk": "Жінка біля криниці",
+    "pl": "Kobieta przy studni",
+    "ru": "Женщина у колодца",
+    "fr": "La femme au puits",
+    "de": "Die Frau am Brunnen",
+    "es": "La mujer junto al pozo",
+    "pt": "A mulher junto ao poço"
+   },
+   "place": {
+    "en": "Sychar in Samaria",
+    "uk": "Сихар у Самарії",
+    "pl": "Sychar w Samarii",
+    "ru": "Сихарь в Самарии",
+    "fr": "Sychar, en Samarie",
+    "de": "Sychar in Samaria",
+    "es": "Sicar, en Samaria",
+    "pt": "Sicar, na Samaria"
+   },
+   "lines": {
+    "en": [
+     "Tired from the road, Jesus sat by Jacob’s well in Samaria at midday.",
+     "He asked a Samaritan woman for a drink and offered her living water.",
+     "He told her everything about her life and revealed that he is the Messiah.",
+     "She ran back to her town and said: come and see a man who told me everything I ever did."
+    ],
+    "uk": [
+     "Втомлений дорогою, Ісус сів опівдні біля Яковової криниці в Самарії.",
+     "Він попросив пити в самарянки й запропонував їй живу воду.",
+     "Він розповів їй усе про її життя й відкрив, що Він — Месія.",
+     "Вона побігла до свого міста й сказала: «Ідіть і подивіться на чоловіка, який розповів мені все, що я робила»."
+    ],
+    "pl": [
+     "Zmęczony drogą Jezus usiadł w południe przy studni Jakuba w Samarii.",
+     "Poprosił samarytańską kobietę o wodę do picia i ofiarował jej wodę żywą.",
+     "Powiedział jej wszystko o jej życiu i objawił, że jest Mesjaszem.",
+     "Pobiegła do swego miasta i powiedziała: „Chodźcie i zobaczcie człowieka, który powiedział mi wszystko, co uczyniłam”."
+    ],
+    "ru": [
+     "Уставший с дороги, Иисус сел у колодца Иакова в Самарии в полдень.",
+     "Он попросил пить у самарянки и предложил ей живую воду.",
+     "Он рассказал ей всё о её жизни и открыл, что он Мессия.",
+     "Она побежала в свой город и сказала: придите, посмотрите человека, который сказал мне всё, что я сделала."
+    ],
+    "fr": [
+     "Fatigué par la route, Jésus s’assit au bord du puits de Jacob, en Samarie, à midi.",
+     "Il demanda à boire à une Samaritaine et lui offrit une eau vive.",
+     "Il lui dit tout ce qu’elle avait vécu et lui révéla qu’il est le Messie.",
+     "Elle courut vers sa ville et dit : venez voir un homme qui m’a dit tout ce que j’ai fait."
+    ],
+    "de": [
+     "Müde von der Reise setzte sich Jesus mittags an den Jakobsbrunnen in Samaria.",
+     "Er bat eine samaritische Frau um einen Schluck Wasser und bot ihr lebendiges Wasser an.",
+     "Er sagte ihr alles, was in ihrem Leben war, und gab sich ihr als der Messias zu erkennen.",
+     "Sie lief zurück in ihre Stadt und sagte: Kommt und seht einen Mann, der mir alles gesagt hat, was ich getan habe."
+    ],
+    "es": [
+     "Cansado del camino, Jesús se sentó al mediodía junto al pozo de Jacob, en Samaria.",
+     "Pidió de beber a una mujer samaritana y le ofreció agua viva.",
+     "Le dijo todo lo que había en su vida y le reveló que él es el Mesías.",
+     "Ella corrió a su pueblo y dijo: vengan a ver a un hombre que me dijo todo lo que he hecho."
+    ],
+    "pt": [
+     "Cansado da estrada, Jesus sentou-se junto ao poço de Jacó, na Samaria, ao meio-dia.",
+     "Pediu água a uma mulher samaritana e lhe ofereceu água viva.",
+     "Disse a ela tudo sobre a sua vida e revelou que ele é o Messias.",
+     "Ela correu de volta à sua cidade e disse: venham ver um homem que me disse tudo o que eu já fiz."
+    ]
+   },
+   "question": {
+    "en": "What thirst in you has nothing else been able to satisfy?",
+    "uk": "Яку спрагу у вас досі ніщо не змогло вгамувати?",
+    "pl": "Jakiego pragnienia w tobie nic innego nie zdołało ugasić?",
+    "ru": "Какую жажду в вас ничто другое не смогло утолить?",
+    "fr": "Quelle soif en vous rien d’autre n’a-t-il pu apaiser ?",
+    "de": "Welcher Durst in dir ist von nichts anderem gestillt worden?",
+    "es": "¿Qué sed hay en ti que nada ha podido saciar?",
+    "pt": "Que sede em você nada mais conseguiu saciar?"
+   }
+  },
+  {
+   "id": "nazareth",
+   "number": 11,
+   "ref": "LUK 4:18",
+   "chapter": "LUK 4",
+   "title": {
+    "en": "Good news for the poor",
+    "uk": "Добра вістка для вбогих",
+    "pl": "Dobra nowina dla ubogich",
+    "ru": "Благая весть для бедных",
+    "fr": "Une bonne nouvelle pour les pauvres",
+    "de": "Gute Nachricht für die Armen",
+    "es": "Buenas noticias para los pobres",
+    "pt": "Boa notícia para os pobres"
+   },
+   "place": {
+    "en": "Nazareth",
+    "uk": "Назарет",
+    "pl": "Nazaret",
+    "ru": "Назарет",
+    "fr": "Nazareth",
+    "de": "Nazareth",
+    "es": "Nazaret",
+    "pt": "Nazaré"
+   },
+   "lines": {
+    "en": [
+     "In Nazareth, where he grew up, Jesus stood up in the synagogue on the Sabbath.",
+     "He read from the prophet Isaiah about good news for the poor and freedom for captives.",
+     "Then he said that this Scripture had been fulfilled that day, as they listened.",
+     "His own town would not accept him, but he passed through the crowd and went on his way."
+    ],
+    "uk": [
+     "У Назареті, де Він виріс, Ісус підвівся в синагозі в суботу.",
+     "Він прочитав слова пророка Ісаї про добру вістку для вбогих і свободу для полонених.",
+     "Потім сказав, що цього дня, поки вони слухали, це Писання збулося.",
+     "Рідне місто не прийняло Його, але Він пройшов крізь натовп і пішов Своєю дорогою."
+    ],
+    "pl": [
+     "W Nazarecie, gdzie dorastał, Jezus wstał w synagodze w dzień szabatu.",
+     "Przeczytał słowa proroka Izajasza o dobrej nowinie dla ubogich i wolności dla uwięzionych.",
+     "Potem powiedział, że to Pismo spełniło się dzisiaj, gdy Go słuchali.",
+     "Jego własne miasto nie chciało Go przyjąć, ale On przeszedł przez tłum i poszedł dalej."
+    ],
+    "ru": [
+     "В Назарете, где он вырос, Иисус встал в синагоге в субботу.",
+     "Он прочитал слова пророка Исаии о благой вести для бедных и свободе для пленных.",
+     "Потом он сказал, что это Писание исполнилось сегодня, у них на слуху.",
+     "Родной город не принял его, но он прошёл сквозь толпу и пошёл дальше."
+    ],
+    "fr": [
+     "À Nazareth, où il avait grandi, Jésus se leva dans la synagogue le jour du sabbat.",
+     "Il lut dans le prophète Isaïe une bonne nouvelle pour les pauvres et la liberté pour les captifs.",
+     "Puis il dit que cette Écriture s’accomplissait ce jour-là, sous leurs yeux.",
+     "Les gens de sa ville ne voulurent pas l’accueillir, mais il passa au milieu de la foule et poursuivit sa route."
+    ],
+    "de": [
+     "In Nazareth, wo er aufgewachsen war, stand Jesus am Sabbat in der Synagoge auf.",
+     "Er las aus dem Propheten Jesaja von der guten Nachricht für die Armen und der Freiheit für die Gefangenen.",
+     "Dann sagte er, dieses Schriftwort habe sich heute erfüllt, vor ihren Ohren.",
+     "Seine eigene Stadt wollte ihn nicht annehmen, aber er ging mitten durch die Menge hindurch seinen Weg."
+    ],
+    "es": [
+     "En Nazaret, donde se había criado, Jesús se puso de pie en la sinagoga un sábado.",
+     "Leyó al profeta Isaías sobre la buena noticia para los pobres y la libertad para los cautivos.",
+     "Luego dijo que esa Escritura se había cumplido hoy, mientras ellos la escuchaban.",
+     "Su propio pueblo no quiso aceptarlo, pero él pasó por en medio de la gente y siguió su camino."
+    ],
+    "pt": [
+     "Em Nazaré, onde cresceu, Jesus se levantou na sinagoga num dia de sábado.",
+     "Leu do profeta Isaías sobre a boa notícia aos pobres e a liberdade aos cativos.",
+     "Depois disse que aquela Escritura se cumpria naquele dia, enquanto eles ouviam.",
+     "Sua própria cidade não quis aceitá-lo, mas ele passou pelo meio da multidão e seguiu seu caminho."
+    ]
+   },
+   "question": {
+    "en": "What would “good news” sound like for you today?",
+    "uk": "Що для вас сьогодні прозвучало б як «добра вістка»?",
+    "pl": "Jak brzmiałaby dla ciebie dziś „dobra nowina”?",
+    "ru": "Какой была бы для вас «благая весть» сегодня?",
+    "fr": "À quoi ressemblerait une « bonne nouvelle » pour vous aujourd’hui ?",
+    "de": "Wie würde sich für dich heute „gute Nachricht“ anhören?",
+    "es": "¿Cómo sonaría hoy una «buena noticia» para ti?",
+    "pt": "Como soaria uma “boa notícia” para você hoje?"
+   }
+  },
+  {
+   "id": "great-catch",
+   "number": 12,
+   "ref": "LUK 5:10",
+   "chapter": "LUK 5",
+   "title": {
+    "en": "Fishers of people",
+    "uk": "Ловці людей",
+    "pl": "Rybacy ludzi",
+    "ru": "Ловцы человеков",
+    "fr": "Pêcheurs d’hommes",
+    "de": "Menschenfischer",
+    "es": "Pescadores de personas",
+    "pt": "Pescadores de gente"
+   },
+   "place": {
+    "en": "Lake of Gennesaret",
+    "uk": "Озеро Геннесарет",
+    "pl": "Jezioro Genezaret",
+    "ru": "Геннисаретское озеро",
+    "fr": "Lac de Génésareth",
+    "de": "See Genezareth",
+    "es": "Lago de Genesaret",
+    "pt": "Lago de Genesaré"
+   },
+   "lines": {
+    "en": [
+     "Simon Peter had fished all night and caught nothing.",
+     "Jesus told him to put out into deep water, and the nets filled until they began to break.",
+     "Peter fell at his knees and said that he was a sinful man.",
+     "Jesus told him not to be afraid: from now on he would catch people. They left everything and followed him."
+    ],
+    "uk": [
+     "Симон Петро цілу ніч ловив рибу й нічого не впіймав.",
+     "Ісус сказав йому відплисти на глибину, і сіті наповнилися так, що почали рватися.",
+     "Петро впав до колін Ісуса й сказав, що він грішна людина.",
+     "Ісус сказав йому не боятися: віднині він ловитиме людей. Вони покинули все й пішли за Ним."
+    ],
+    "pl": [
+     "Szymon Piotr łowił całą noc i nic nie złowił.",
+     "Jezus kazał mu wypłynąć na głębię, a sieci napełniły się tak, że zaczęły się rwać.",
+     "Piotr upadł Mu do kolan i powiedział, że jest człowiekiem grzesznym.",
+     "Jezus powiedział, żeby się nie bał: od tej chwili będzie łowił ludzi. Zostawili wszystko i poszli za Nim."
+    ],
+    "ru": [
+     "Симон Пётр всю ночь ловил рыбу и ничего не поймал.",
+     "Иисус велел ему отплыть на глубину, и сети наполнились так, что стали рваться.",
+     "Пётр упал к ногам Иисуса и сказал, что он человек грешный.",
+     "Иисус сказал не бояться: отныне Пётр будет ловить людей. Они оставили всё и пошли за ним."
+    ],
+    "fr": [
+     "Simon Pierre avait pêché toute la nuit sans rien prendre.",
+     "Jésus lui dit d’avancer en eau profonde, et les filets se remplirent au point de se déchirer.",
+     "Pierre tomba aux genoux de Jésus et dit qu’il était un homme pécheur.",
+     "Jésus lui dit de ne pas avoir peur : désormais, il prendrait des hommes. Ils laissèrent tout et le suivirent."
+    ],
+    "de": [
+     "Simon Petrus hatte die ganze Nacht gefischt und nichts gefangen.",
+     "Jesus sagte ihm, er solle hinausfahren, wo es tief ist, und die Netze füllten sich, bis sie zu reißen begannen.",
+     "Petrus fiel Jesus zu Füßen und sagte, er sei ein sündiger Mensch.",
+     "Jesus sagte ihm, er solle keine Angst haben: Von nun an werde er Menschen fangen. Sie ließen alles zurück und folgten ihm."
+    ],
+    "es": [
+     "Simón Pedro había pescado toda la noche y no había recogido nada.",
+     "Jesús le dijo que se adentrara en aguas profundas, y las redes se llenaron hasta casi romperse.",
+     "Pedro cayó de rodillas ante Jesús y dijo que era un hombre pecador.",
+     "Jesús le dijo que no temiera: desde ahora pescaría personas. Lo dejaron todo y lo siguieron."
+    ],
+    "pt": [
+     "Simão Pedro tinha pescado a noite inteira e não havia apanhado nada.",
+     "Jesus lhe disse que fosse para águas mais fundas, e as redes se encheram até começarem a romper.",
+     "Pedro se atirou aos joelhos de Jesus e disse que era um homem pecador.",
+     "Jesus lhe disse que não tivesse medo: dali em diante ele pescaria gente. Eles deixaram tudo e o seguiram."
+    ]
+   },
+   "question": {
+    "en": "Where is Jesus asking you to try again, in deeper water?",
+    "uk": "Де Ісус просить вас спробувати ще раз, на більшій глибині?",
+    "pl": "Gdzie Jezus prosi cię, byś spróbował jeszcze raz, na głębszej wodzie?",
+    "ru": "Где Иисус просит вас попробовать ещё раз, на глубине?",
+    "fr": "Où Jésus vous demande-t-il de retenter votre chance, en eau plus profonde ?",
+    "de": "Wo bittet Jesus dich, es noch einmal zu versuchen, im tieferen Wasser?",
+    "es": "¿En qué te pide Jesús que lo intentes de nuevo, en aguas más profundas?",
+    "pt": "Onde Jesus está pedindo que você tente de novo, em águas mais fundas?"
+   }
+  },
+  {
+   "id": "roof",
+   "number": 13,
+   "ref": "MRK 2:5",
+   "chapter": "MRK 2",
+   "title": {
+    "en": "Through the roof",
+    "uk": "Крізь дах",
+    "pl": "Przez dach",
+    "ru": "Через крышу",
+    "fr": "Par le toit",
+    "de": "Durch das Dach",
+    "es": "Por el techo",
+    "pt": "Pelo telhado"
+   },
+   "place": {
+    "en": "Capernaum",
+    "uk": "Капернаум",
+    "pl": "Kafarnaum",
+    "ru": "Капернаум",
+    "fr": "Capharnaüm",
+    "de": "Kapernaum",
+    "es": "Cafarnaúm",
+    "pt": "Cafarnaum"
+   },
+   "lines": {
+    "en": [
+     "So many people crowded into a house in Capernaum that no one could reach the door.",
+     "Four men carried a paralysed man up, opened the roof and lowered him down to Jesus.",
+     "Seeing their faith, Jesus told the man that his sins were forgiven.",
+     "Then he told him to get up, take his mat and go home, and the man walked out in front of them all."
+    ],
+    "uk": [
+     "У Капернаумі до будинку зійшлося стільки людей, що ніхто не міг пробратися до дверей.",
+     "Четверо чоловіків принесли паралізованого, розкрили дах і спустили його до Ісуса.",
+     "Побачивши їхню віру, Ісус сказав хворому, що гріхи його прощені.",
+     "Потім наказав йому встати, взяти свою постіль і йти додому, і той вийшов на очах у всіх."
+    ],
+    "pl": [
+     "W domu w Kafarnaum zebrało się tyle ludzi, że nikt nie mógł dojść do drzwi.",
+     "Czterech mężczyzn przyniosło sparaliżowanego, rozebrało dach i spuściło go do Jezusa.",
+     "Widząc ich wiarę, Jezus powiedział choremu, że jego grzechy są odpuszczone.",
+     "Potem kazał mu wstać, wziąć swoje posłanie i iść do domu, a ten wyszedł na oczach wszystkich."
+    ],
+    "ru": [
+     "В дом в Капернауме набралось столько людей, что до двери было не добраться.",
+     "Четверо мужчин принесли расслабленного, разобрали крышу и опустили его к Иисусу.",
+     "Увидев их веру, Иисус сказал больному, что грехи его прощены.",
+     "Потом велел ему встать, взять постель и идти домой, и тот пошёл на глазах у всех."
+    ],
+    "fr": [
+     "Tant de gens s’étaient entassés dans une maison de Capharnaüm que personne ne pouvait atteindre la porte.",
+     "Quatre hommes portèrent un paralysé, ouvrirent le toit et le descendirent devant Jésus.",
+     "Voyant leur foi, Jésus dit à l’homme que ses péchés étaient pardonnés.",
+     "Puis il lui dit de se lever, de prendre sa natte et de rentrer chez lui, et l’homme sortit devant tout le monde."
+    ],
+    "de": [
+     "So viele Menschen drängten sich in ein Haus in Kapernaum, dass niemand mehr zur Tür kam.",
+     "Vier Männer trugen einen Gelähmten hinauf, deckten das Dach ab und ließen ihn zu Jesus hinunter.",
+     "Als Jesus ihren Glauben sah, sagte er dem Mann, seine Sünden seien vergeben.",
+     "Dann sagte er ihm, er solle aufstehen, seine Matte nehmen und heimgehen, und der Mann ging vor aller Augen hinaus."
+    ],
+    "es": [
+     "Tanta gente se apiñó en una casa de Cafarnaúm que nadie podía llegar a la puerta.",
+     "Cuatro hombres subieron a un paralítico, abrieron el techo y lo bajaron hasta Jesús.",
+     "Al ver su fe, Jesús le dijo al hombre que sus pecados estaban perdonados.",
+     "Luego le dijo que se levantara, tomara su camilla y se fuera a casa, y el hombre salió caminando delante de todos."
+    ],
+    "pt": [
+     "Tanta gente se apertou numa casa em Cafarnaum que ninguém conseguia chegar à porta.",
+     "Quatro homens carregaram um paralítico, abriram o telhado e o desceram até Jesus.",
+     "Vendo a fé deles, Jesus disse ao homem que seus pecados estavam perdoados.",
+     "Depois mandou que ele se levantasse, pegasse sua maca e fosse para casa, e o homem saiu andando diante de todos."
+    ]
+   },
+   "question": {
+    "en": "Who could you carry to Jesus in prayer today?",
+    "uk": "Кого ви можете сьогодні принести до Ісуса в молитві?",
+    "pl": "Kogo możesz dziś zanieść do Jezusa w modlitwie?",
+    "ru": "Кого вы можете сегодня принести к Иисусу в молитве?",
+    "fr": "Qui pourriez-vous porter à Jésus dans la prière aujourd’hui ?",
+    "de": "Wen könntest du heute im Gebet zu Jesus tragen?",
+    "es": "¿A quién podrías llevar hoy a Jesús en tu oración?",
+    "pt": "Quem você poderia levar a Jesus em oração hoje?"
+   }
+  },
+  {
+   "id": "beatitudes",
+   "number": 14,
+   "ref": "MAT 5:3",
+   "chapter": "MAT 5",
+   "title": {
+    "en": "Blessed are the poor in spirit",
+    "uk": "Блаженні вбогі духом",
+    "pl": "Błogosławieni ubodzy w duchu",
+    "ru": "Блаженны нищие духом",
+    "fr": "Heureux les pauvres de cœur",
+    "de": "Selig, die arm sind vor Gott",
+    "es": "Bienaventurados los pobres de espíritu",
+    "pt": "Bem-aventurados os pobres em espírito"
+   },
+   "place": {
+    "en": "A mountain in Galilee",
+    "uk": "Гора в Галилеї",
+    "pl": "Góra w Galilei",
+    "ru": "Гора в Галилее",
+    "fr": "Une montagne de Galilée",
+    "de": "Ein Berg in Galiläa",
+    "es": "Un monte de Galilea",
+    "pt": "Um monte na Galileia"
+   },
+   "lines": {
+    "en": [
+     "Large crowds followed Jesus, so he went up the mountain, sat down and began to teach.",
+     "He called blessed the poor in spirit, those who mourn, the meek and the merciful.",
+     "He called blessed the pure in heart, the peacemakers and those who hunger for righteousness.",
+     "He told those persecuted for his sake to rejoice, for their reward in heaven is great."
+    ],
+    "uk": [
+     "За Ісусом ішли великі натовпи, тож Він піднявся на гору, сів і почав навчати.",
+     "Він назвав блаженними вбогих духом, тих, хто плаче, лагідних і милосердних.",
+     "Він назвав блаженними чистих серцем, миротворців і тих, хто голодний і спраглий правди.",
+     "Тим, кого переслідують за Нього, Він сказав радіти, бо велика їхня нагорода на небесах."
+    ],
+    "pl": [
+     "Wielkie tłumy szły za Jezusem, więc wszedł na górę, usiadł i zaczął nauczać.",
+     "Błogosławionymi nazwał ubogich w duchu, płaczących, cichych i miłosiernych.",
+     "Błogosławionymi nazwał czystych sercem, wprowadzających pokój i tych, którzy łakną sprawiedliwości.",
+     "Prześladowanym z powodu Niego kazał się radować, bo wielka jest ich nagroda w niebie."
+    ],
+    "ru": [
+     "За Иисусом шли большие толпы, и он поднялся на гору, сел и начал учить.",
+     "Он назвал блаженными нищих духом, плачущих, кротких и милостивых.",
+     "Он назвал блаженными чистых сердцем, миротворцев и жаждущих правды.",
+     "Гонимым за него он сказал радоваться: велика их награда на небесах."
+    ],
+    "fr": [
+     "De grandes foules suivaient Jésus ; il monta donc sur la montagne, s’assit et commença à enseigner.",
+     "Il dit heureux les pauvres de cœur, ceux qui pleurent, les doux et les miséricordieux.",
+     "Il dit heureux les cœurs purs, les artisans de paix et ceux qui ont faim et soif de justice.",
+     "À ceux qu’on persécute à cause de lui, il dit de se réjouir, car leur récompense est grande dans les cieux."
+    ],
+    "de": [
+     "Große Scharen folgten Jesus, und so stieg er auf den Berg, setzte sich und begann zu lehren.",
+     "Er nannte selig, die arm sind vor Gott, die Trauernden, die Sanftmütigen und die Barmherzigen.",
+     "Er nannte selig, die reinen Herzens sind, die Frieden stiften und die nach Gerechtigkeit hungern.",
+     "Denen, die um seinetwillen verfolgt werden, sagte er, sie sollten sich freuen, denn ihr Lohn im Himmel sei groß."
+    ],
+    "es": [
+     "Grandes multitudes seguían a Jesús, así que subió al monte, se sentó y comenzó a enseñar.",
+     "Llamó bienaventurados a los pobres de espíritu, a los que lloran, a los mansos y a los misericordiosos.",
+     "Llamó bienaventurados a los de corazón limpio, a los que trabajan por la paz y a los que tienen hambre de justicia.",
+     "A los perseguidos por causa suya les dijo que se alegraran, porque su recompensa en el cielo es grande."
+    ],
+    "pt": [
+     "Grandes multidões seguiam Jesus, então ele subiu o monte, sentou-se e começou a ensinar.",
+     "Chamou de bem-aventurados os pobres em espírito, os aflitos, os mansos e os misericordiosos.",
+     "Chamou de bem-aventurados os puros de coração, os pacificadores e os que têm fome de justiça.",
+     "Disse aos perseguidos por causa dele que se alegrassem, pois é grande a sua recompensa no céu."
+    ]
+   },
+   "question": {
+    "en": "Which of these blessings do you need most right now?",
+    "uk": "Яке з цих благословень потрібне вам найбільше саме зараз?",
+    "pl": "Którego z tych błogosławieństw potrzebujesz teraz najbardziej?",
+    "ru": "В каком из этих благословений вы нуждаетесь сейчас больше всего?",
+    "fr": "De laquelle de ces bénédictions avez-vous le plus besoin en ce moment ?",
+    "de": "Welchen dieser Zusprüche brauchst du jetzt am meisten?",
+    "es": "¿Cuál de estas bienaventuranzas necesitas más ahora mismo?",
+    "pt": "De qual dessas bem-aventuranças você mais precisa agora?"
+   }
+  },
+  {
+   "id": "our-father",
+   "number": 15,
+   "ref": "MAT 6:9",
+   "chapter": "MAT 6",
+   "title": {
+    "en": "Our Father",
+    "uk": "Отче наш",
+    "pl": "Ojcze nasz",
+    "ru": "Отче наш",
+    "fr": "Notre Père",
+    "de": "Vaterunser",
+    "es": "Padre nuestro",
+    "pt": "Pai Nosso"
+   },
+   "place": {
+    "en": "A mountain in Galilee",
+    "uk": "Гора в Галилеї",
+    "pl": "Góra w Galilei",
+    "ru": "Гора в Галилее",
+    "fr": "Une montagne de Galilée",
+    "de": "Ein Berg in Galiläa",
+    "es": "Un monte de Galilea",
+    "pt": "Um monte na Galileia"
+   },
+   "lines": {
+    "en": [
+     "On the mountain, Jesus taught his disciples how to pray.",
+     "Not to be seen by others, but in secret, to the Father who sees in secret.",
+     "Not with many empty words, for the Father knows what we need before we ask.",
+     "Then he gave them the prayer that begins: Our Father in heaven."
+    ],
+    "uk": [
+     "На горі Ісус навчав Своїх учнів молитися.",
+     "Не напоказ перед людьми, а потай, до Отця, Який бачить таємне.",
+     "Не багатослівно й порожньо, адже Отець знає, що нам потрібно, ще перш ніж ми попросимо.",
+     "Тоді Він дав їм молитву, що починається словами: «Отче наш, що єси на небесах»."
+    ],
+    "pl": [
+     "Na górze Jezus uczył swoich uczniów, jak się modlić.",
+     "Nie na pokaz, lecz w ukryciu, do Ojca, który widzi w ukryciu.",
+     "Nie wieloma pustymi słowami, bo Ojciec wie, czego potrzebujemy, zanim Go poprosimy.",
+     "Potem dał im modlitwę, która zaczyna się słowami: „Ojcze nasz, któryś jest w niebie”."
+    ],
+    "ru": [
+     "На горе Иисус учил учеников молиться.",
+     "Не напоказ людям, а в тайне, к Отцу, который видит тайное.",
+     "Не множеством пустых слов, ведь Отец знает, что нам нужно, прежде чем мы попросим.",
+     "Потом он дал им молитву, которая начинается словами: «Отче наш, сущий на небесах»."
+    ],
+    "fr": [
+     "Sur la montagne, Jésus apprit à ses disciples comment prier.",
+     "Non pour être vus des autres, mais en secret, devant le Père qui voit dans le secret.",
+     "Non avec beaucoup de paroles creuses, car le Père sait de quoi nous avons besoin avant que nous le demandions.",
+     "Puis il leur donna la prière qui commence ainsi : Notre Père qui es aux cieux."
+    ],
+    "de": [
+     "Auf dem Berg lehrte Jesus seine Jünger beten.",
+     "Nicht, um von anderen gesehen zu werden, sondern im Verborgenen, zum Vater, der im Verborgenen sieht.",
+     "Nicht mit vielen leeren Worten, denn der Vater weiß, was wir brauchen, noch bevor wir bitten.",
+     "Dann gab er ihnen das Gebet, das beginnt: Vater unser im Himmel."
+    ],
+    "es": [
+     "En el monte, Jesús enseñó a sus discípulos cómo orar.",
+     "No para que los vieran los demás, sino en secreto, al Padre que ve en lo secreto.",
+     "No con muchas palabras vacías, pues el Padre sabe lo que necesitamos antes de que se lo pidamos.",
+     "Entonces les dio la oración que comienza: Padre nuestro que estás en el cielo."
+    ],
+    "pt": [
+     "No monte, Jesus ensinou seus discípulos a rezar.",
+     "Não para serem vistos pelos outros, mas em segredo, ao Pai que vê em segredo.",
+     "Não com muitas palavras vazias, pois o Pai sabe de que precisamos antes de pedirmos.",
+     "Então lhes deu a oração que começa assim: Pai nosso, que estás nos céus."
+    ]
+   },
+   "question": {
+    "en": "Could you pray the Our Father slowly today, one line at a time?",
+    "uk": "Чи можете ви сьогодні повільно помолитися «Отче наш», рядок за рядком?",
+    "pl": "Czy możesz dziś odmówić „Ojcze nasz” powoli, wers po wersie?",
+    "ru": "Можно ли сегодня прочитать «Отче наш» медленно, строку за строкой?",
+    "fr": "Pourriez-vous prier le « Notre Père » lentement aujourd’hui, une ligne après l’autre ?",
+    "de": "Könntest du heute das Vaterunser langsam beten, Zeile für Zeile?",
+    "es": "¿Podrías rezar hoy el «Padre nuestro» despacio, una línea a la vez?",
+    "pt": "Você poderia rezar o Pai Nosso devagar hoje, uma frase de cada vez?"
+   }
+  },
+  {
+   "id": "centurion",
+   "number": 16,
+   "ref": "MAT 8:8",
+   "chapter": "MAT 8",
+   "title": {
+    "en": "The centurion’s faith",
+    "uk": "Віра сотника",
+    "pl": "Wiara setnika",
+    "ru": "Вера сотника",
+    "fr": "La foi du centurion",
+    "de": "Der Glaube des Hauptmanns",
+    "es": "La fe del centurión",
+    "pt": "A fé do centurião"
+   },
+   "place": {
+    "en": "Capernaum",
+    "uk": "Капернаум",
+    "pl": "Kafarnaum",
+    "ru": "Капернаум",
+    "fr": "Capharnaüm",
+    "de": "Kapernaum",
+    "es": "Cafarnaúm",
+    "pt": "Cafarnaum"
+   },
+   "lines": {
+    "en": [
+     "In Capernaum, a Roman centurion came to Jesus because his servant lay paralysed and suffering.",
+     "Jesus offered to come and heal him.",
+     "The centurion said he was not worthy to have Jesus under his roof: only say the word, and his servant would be healed.",
+     "Jesus marvelled at his faith, and the servant was healed that very hour."
+    ],
+    "uk": [
+     "У Капернаумі до Ісуса прийшов римський сотник, бо його слуга лежав паралізований і страждав.",
+     "Ісус запропонував прийти й зцілити його.",
+     "Сотник відповів, що негідний прийняти Ісуса під своїм дахом: нехай лише скаже слово, і слуга одужає.",
+     "Ісус здивувався його вірі, і слуга одужав тієї ж години."
+    ],
+    "pl": [
+     "W Kafarnaum rzymski setnik przyszedł do Jezusa, bo jego sługa leżał sparaliżowany i cierpiał.",
+     "Jezus zaproponował, że przyjdzie i go uzdrowi.",
+     "Setnik powiedział, że nie jest godzien, by Jezus wszedł pod jego dach: wystarczy, że powie słowo, a jego sługa będzie uzdrowiony.",
+     "Jezus zdumiał się jego wiarą, a sługa został uzdrowiony w tej samej godzinie."
+    ],
+    "ru": [
+     "В Капернауме римский сотник пришёл к Иисусу, потому что его слуга лежал парализованный и страдал.",
+     "Иисус предложил прийти и исцелить его.",
+     "Сотник ответил, что недостоин принять Иисуса под свою крышу: пусть только скажет слово, и слуга выздоровеет.",
+     "Иисус удивился его вере, и слуга исцелился в тот же час."
+    ],
+    "fr": [
+     "À Capharnaüm, un centurion romain vint trouver Jésus parce que son serviteur était paralysé et souffrait.",
+     "Jésus proposa de venir le guérir.",
+     "Le centurion répondit qu’il n’était pas digne de recevoir Jésus sous son toit : qu’il dise seulement une parole, et son serviteur serait guéri.",
+     "Jésus admira sa foi, et le serviteur fut guéri à cette heure même."
+    ],
+    "de": [
+     "In Kapernaum kam ein römischer Hauptmann zu Jesus, weil sein Diener gelähmt war und litt.",
+     "Jesus bot an, zu kommen und ihn zu heilen.",
+     "Der Hauptmann sagte, er sei nicht würdig, dass Jesus unter sein Dach komme: Er brauche nur ein Wort zu sagen, so werde sein Diener gesund.",
+     "Jesus staunte über seinen Glauben, und der Diener wurde in derselben Stunde gesund."
+    ],
+    "es": [
+     "En Cafarnaúm, un centurión romano fue a ver a Jesús porque su siervo yacía paralítico y sufriendo.",
+     "Jesús se ofreció a ir a sanarlo.",
+     "El centurión dijo que no era digno de que Jesús entrara en su casa: bastaba una palabra, y su siervo quedaría sano.",
+     "Jesús se maravilló de su fe, y el siervo quedó sano en esa misma hora."
+    ],
+    "pt": [
+     "Em Cafarnaum, um centurião romano foi até Jesus porque seu servo estava paralítico e sofrendo muito.",
+     "Jesus se ofereceu para ir curá-lo.",
+     "O centurião disse que não era digno de receber Jesus em sua casa: bastava uma palavra, e seu servo seria curado.",
+     "Jesus se admirou de sua fé, e o servo foi curado naquela mesma hora."
+    ]
+   },
+   "question": {
+    "en": "Do you trust that one word from Jesus is enough?",
+    "uk": "Чи вірите ви, що одного слова від Ісуса досить?",
+    "pl": "Czy ufasz, że jedno słowo Jezusa wystarczy?",
+    "ru": "Доверяете ли вы тому, что одного слова Иисуса достаточно?",
+    "fr": "Croyez-vous qu’une seule parole de Jésus suffit ?",
+    "de": "Vertraust du darauf, dass ein Wort von Jesus genügt?",
+    "es": "¿Confías en que una sola palabra de Jesús es suficiente?",
+    "pt": "Você confia que uma só palavra de Jesus basta?"
+   }
+  },
+  {
+   "id": "nain",
+   "number": 17,
+   "ref": "LUK 7:13",
+   "chapter": "LUK 7",
+   "title": {
+    "en": "The widow’s son at Nain",
+    "uk": "Син вдови з Наїна",
+    "pl": "Syn wdowy z Nain",
+    "ru": "Сын вдовы в Наине",
+    "fr": "Le fils de la veuve à Naïn",
+    "de": "Der Sohn der Witwe von Nain",
+    "es": "El hijo de la viuda de Naín",
+    "pt": "O filho da viúva de Naim"
+   },
+   "place": {
+    "en": "Nain",
+    "uk": "Наїн",
+    "pl": "Nain",
+    "ru": "Наин",
+    "fr": "Naïn",
+    "de": "Nain",
+    "es": "Naín",
+    "pt": "Naim"
+   },
+   "lines": {
+    "en": [
+     "At the gate of the town of Nain, Jesus met a funeral.",
+     "The dead man was the only son of his mother, and she was a widow.",
+     "Jesus had compassion on her, told her not to weep and touched the bier.",
+     "He told the young man to rise, and gave him back to his mother."
+    ],
+    "uk": [
+     "Біля брами міста Наїн Ісус зустрів похоронну процесію.",
+     "Померлий був єдиним сином у своєї матері, а вона була вдовою.",
+     "Ісус змилосердився над нею, сказав їй не плакати й доторкнувся до ноші.",
+     "Він наказав юнакові встати й віддав його матері."
+    ],
+    "pl": [
+     "Przy bramie miasta Nain Jezus spotkał kondukt pogrzebowy.",
+     "Zmarły był jedynym synem swojej matki, a ona była wdową.",
+     "Jezus zlitował się nad nią, powiedział jej, żeby nie płakała, i dotknął mar.",
+     "Powiedział młodzieńcowi, by wstał, i oddał go jego matce."
+    ],
+    "ru": [
+     "У ворот города Наина Иисус встретил похоронную процессию.",
+     "Умерший был единственным сыном у матери, а она была вдовой.",
+     "Иисус сжалился над ней, сказал ей не плакать и прикоснулся к носилкам.",
+     "Он велел юноше встать и отдал его матери."
+    ],
+    "fr": [
+     "À la porte de la ville de Naïn, Jésus rencontra un cortège funèbre.",
+     "Le mort était le fils unique de sa mère, et elle était veuve.",
+     "Pris de compassion pour elle, Jésus lui dit de ne pas pleurer et toucha le cercueil.",
+     "Il dit au jeune homme de se lever, et il le rendit à sa mère."
+    ],
+    "de": [
+     "Am Tor der Stadt Nain begegnete Jesus einem Trauerzug.",
+     "Der Tote war der einzige Sohn seiner Mutter, und sie war Witwe.",
+     "Jesus hatte Mitleid mit ihr, sagte ihr, sie solle nicht weinen, und berührte die Bahre.",
+     "Er sagte dem jungen Mann, er solle aufstehen, und gab ihn seiner Mutter zurück."
+    ],
+    "es": [
+     "A la puerta del pueblo de Naín, Jesús se encontró con un funeral.",
+     "El muerto era el hijo único de su madre, y ella era viuda.",
+     "Jesús sintió compasión por ella, le dijo que no llorara y tocó el féretro.",
+     "Le dijo al joven que se levantara, y se lo devolvió a su madre."
+    ],
+    "pt": [
+     "À porta da cidade de Naim, Jesus encontrou um cortejo fúnebre.",
+     "O morto era filho único de sua mãe, e ela era viúva.",
+     "Jesus teve compaixão dela, disse que não chorasse e tocou o caixão.",
+     "Mandou que o jovem se levantasse e o devolveu à sua mãe."
+    ]
+   },
+   "question": {
+    "en": "Jesus sees your tears too. What sorrow could you show him?",
+    "uk": "Ісус бачить і ваші сльози. Яким горем ви можете поділитися з Ним?",
+    "pl": "Jezus widzi także twoje łzy. Jaki smutek możesz Mu pokazać?",
+    "ru": "Иисус видит и ваши слёзы. Какую печаль вы можете ему показать?",
+    "fr": "Jésus voit aussi vos larmes. Quel chagrin pourriez-vous lui montrer ?",
+    "de": "Jesus sieht auch deine Tränen. Welchen Kummer könntest du ihm zeigen?",
+    "es": "Jesús ve también tus lágrimas. ¿Qué tristeza podrías mostrarle?",
+    "pt": "Jesus vê também as suas lágrimas. Que tristeza você poderia mostrar a ele?"
+   }
+  },
+  {
+   "id": "loved-much",
+   "number": 18,
+   "ref": "LUK 7:50",
+   "chapter": "LUK 7",
+   "title": {
+    "en": "She loved much",
+    "uk": "Вона багато любила",
+    "pl": "Wiele umiłowała",
+    "ru": "Она много любила",
+    "fr": "Elle a beaucoup aimé",
+    "de": "Sie liebte viel",
+    "es": "Amó mucho",
+    "pt": "Ela amou muito"
+   },
+   "place": {
+    "en": "Galilee",
+    "uk": "Галилея",
+    "pl": "Galilea",
+    "ru": "Галилея",
+    "fr": "Galilée",
+    "de": "Galiläa",
+    "es": "Galilea",
+    "pt": "Galileia"
+   },
+   "lines": {
+    "en": [
+     "Jesus was eating at the house of Simon, a Pharisee.",
+     "A woman known in the town as a sinner came in, weeping, and anointed his feet.",
+     "Simon judged her, but Jesus said her many sins were forgiven, for she loved much.",
+     "He told her that her faith had saved her, and to go in peace."
+    ],
+    "uk": [
+     "Ісус обідав у домі Симона, фарисея.",
+     "Увійшла жінка, відома в місті як грішниця, і, плачучи, помазала Його ноги.",
+     "Симон осудив її, але Ісус сказав, що її численні гріхи прощені, бо вона багато полюбила.",
+     "Він сказав їй, що її віра врятувала її, і відпустив її з миром."
+    ],
+    "pl": [
+     "Jezus jadł posiłek w domu Szymona, faryzeusza.",
+     "Weszła kobieta znana w mieście jako grzesznica, płacząc, i namaściła Jego stopy.",
+     "Szymon ją osądził, ale Jezus powiedział, że jej liczne grzechy są odpuszczone, bo wiele umiłowała.",
+     "Powiedział jej, że jej wiara ją uratowała, i żeby poszła w pokoju."
+    ],
+    "ru": [
+     "Иисус был за трапезой в доме фарисея Симона.",
+     "Вошла женщина, которую в городе знали как грешницу, плача, и помазала ему ноги.",
+     "Симон осудил её, но Иисус сказал, что многие её грехи прощены, потому что она много возлюбила.",
+     "Он сказал ей, что вера её спасла, и велел идти с миром."
+    ],
+    "fr": [
+     "Jésus mangeait chez Simon, un pharisien.",
+     "Une femme connue dans la ville comme pécheresse entra en pleurant et versa du parfum sur ses pieds.",
+     "Simon la jugea, mais Jésus dit que ses nombreux péchés lui étaient pardonnés, parce qu’elle avait beaucoup aimé.",
+     "Il lui dit que sa foi l’avait sauvée et qu’elle pouvait aller en paix."
+    ],
+    "de": [
+     "Jesus war zu Gast im Haus des Pharisäers Simon.",
+     "Eine Frau, die in der Stadt als Sünderin bekannt war, kam weinend herein und salbte seine Füße.",
+     "Simon verurteilte sie, aber Jesus sagte, ihre vielen Sünden seien vergeben, denn sie habe viel geliebt.",
+     "Er sagte ihr, ihr Glaube habe sie gerettet, und sie solle in Frieden gehen."
+    ],
+    "es": [
+     "Jesús estaba comiendo en casa de Simón, un fariseo.",
+     "Entró una mujer conocida en el pueblo como pecadora, llorando, y ungió sus pies.",
+     "Simón la juzgó, pero Jesús dijo que sus muchos pecados estaban perdonados, porque amó mucho.",
+     "Le dijo que su fe la había salvado, y que fuera en paz."
+    ],
+    "pt": [
+     "Jesus estava jantando na casa de Simão, um fariseu.",
+     "Uma mulher conhecida na cidade como pecadora entrou, chorando, e ungiu os pés dele.",
+     "Simão a julgou, mas Jesus disse que os muitos pecados dela estavam perdoados, pois ela amou muito.",
+     "Disse-lhe que a fé dela a havia salvado e que fosse em paz."
+    ]
+   },
+   "question": {
+    "en": "Do you believe Jesus would welcome you just as warmly?",
+    "uk": "Чи вірите ви, що Ісус так само тепло прийняв би й вас?",
+    "pl": "Czy wierzysz, że Jezus przyjąłby cię równie serdecznie?",
+    "ru": "Верите ли вы, что Иисус принял бы и вас так же тепло?",
+    "fr": "Croyez-vous que Jésus vous accueillerait avec la même chaleur ?",
+    "de": "Glaubst du, dass Jesus auch dich so herzlich willkommen heißen würde?",
+    "es": "¿Crees que Jesús te recibiría con la misma ternura?",
+    "pt": "Você acredita que Jesus também acolheria você com tanto carinho?"
+   }
+  },
+  {
+   "id": "sower",
+   "number": 19,
+   "ref": "MAT 13:23",
+   "chapter": "MAT 13",
+   "title": {
+    "en": "The sower",
+    "uk": "Сіяч",
+    "pl": "Siewca",
+    "ru": "Сеятель",
+    "fr": "Le semeur",
+    "de": "Der Sämann",
+    "es": "El sembrador",
+    "pt": "O semeador"
+   },
+   "place": {
+    "en": "Sea of Galilee",
+    "uk": "Галилейське море",
+    "pl": "Jezioro Galilejskie",
+    "ru": "Галилейское море",
+    "fr": "Lac de Galilée",
+    "de": "See Genezareth",
+    "es": "Mar de Galilea",
+    "pt": "Mar da Galileia"
+   },
+   "lines": {
+    "en": [
+     "By the Sea of Galilee, Jesus taught the crowds from a boat.",
+     "He told of a sower whose seed fell on the path, on rocky ground, among thorns and on good soil.",
+     "Only the seed on good soil grew and gave a great harvest.",
+     "The good soil, he explained, is the one who hears the word, understands it and bears fruit."
+    ],
+    "uk": [
+     "Біля Галилейського моря Ісус навчав натовпи з човна.",
+     "Він розповів про сіяча, чиє насіння впало на дорогу, на кам’янисте місце, між терня та на добру землю.",
+     "Лише насіння на доброму ґрунті зійшло й дало рясний урожай.",
+     "Добрий ґрунт, пояснив Він, — це той, хто слухає слово, розуміє його й приносить плід."
+    ],
+    "pl": [
+     "Nad Jeziorem Galilejskim Jezus nauczał tłumy z łodzi.",
+     "Opowiedział o siewcy, którego ziarno padło na drogę, na skałę, między ciernie i na dobrą ziemię.",
+     "Tylko ziarno na dobrej ziemi wyrosło i dało wielki plon.",
+     "Dobra ziemia, wyjaśnił, to ten, kto słyszy słowo, rozumie je i przynosi owoc."
+    ],
+    "ru": [
+     "У Галилейского моря Иисус учил толпы, сидя в лодке.",
+     "Он рассказал о сеятеле, чьи зёрна упали на дорогу, на камни, в терние и на добрую землю.",
+     "Лишь то, что упало на добрую землю, взошло и дало богатый урожай.",
+     "Добрая земля, объяснил он, это тот, кто слышит слово, понимает его и приносит плод."
+    ],
+    "fr": [
+     "Au bord du lac de Galilée, Jésus enseignait les foules depuis une barque.",
+     "Il parla d’un semeur dont les grains tombèrent sur le chemin, sur la pierre, parmi les épines et dans la bonne terre.",
+     "Seuls les grains tombés dans la bonne terre poussèrent et donnèrent une grande moisson.",
+     "La bonne terre, expliqua-t-il, c’est celui qui entend la parole, la comprend et porte du fruit."
+    ],
+    "de": [
+     "Am See Genezareth lehrte Jesus die Menge von einem Boot aus.",
+     "Er erzählte von einem Sämann, dessen Samen auf den Weg fiel, auf felsigen Boden, unter Dornen und auf guten Boden.",
+     "Nur der Samen auf gutem Boden wuchs und brachte eine reiche Ernte.",
+     "Der gute Boden, erklärte er, ist der Mensch, der das Wort hört, es versteht und Frucht bringt."
+    ],
+    "es": [
+     "Junto al mar de Galilea, Jesús enseñaba a las multitudes desde una barca.",
+     "Habló de un sembrador cuya semilla cayó en el camino, en terreno pedregoso, entre espinos y en buena tierra.",
+     "Solo la semilla en buena tierra creció y dio una gran cosecha.",
+     "La buena tierra, explicó, es quien escucha la palabra, la comprende y da fruto."
+    ],
+    "pt": [
+     "À beira do mar da Galileia, Jesus ensinava as multidões de dentro de um barco.",
+     "Contou de um semeador cuja semente caiu no caminho, em terreno pedregoso, entre espinhos e em terra boa.",
+     "Só a semente da terra boa cresceu e deu uma grande colheita.",
+     "A terra boa, explicou ele, é quem ouve a palavra, a compreende e dá fruto."
+    ]
+   },
+   "question": {
+    "en": "What helps God’s word take root in you?",
+    "uk": "Що допомагає Божому слову вкорінитися у вас?",
+    "pl": "Co pomaga słowu Bożemu zapuścić w tobie korzenie?",
+    "ru": "Что помогает слову Божьему укорениться в вас?",
+    "fr": "Qu’est-ce qui aide la parole de Dieu à prendre racine en vous ?",
+    "de": "Was hilft dem Wort Gottes, in dir Wurzeln zu schlagen?",
+    "es": "¿Qué ayuda a que la palabra de Dios eche raíces en ti?",
+    "pt": "O que ajuda a palavra de Deus a criar raiz em você?"
+   }
+  },
+  {
+   "id": "storm",
+   "number": 20,
+   "ref": "MRK 4:39",
+   "chapter": "MRK 4",
+   "title": {
+    "en": "Jesus calms the storm",
+    "uk": "Ісус вгамовує бурю",
+    "pl": "Jezus ucisza burzę",
+    "ru": "Иисус усмиряет бурю",
+    "fr": "Jésus apaise la tempête",
+    "de": "Jesus stillt den Sturm",
+    "es": "Jesús calma la tormenta",
+    "pt": "Jesus acalma a tempestade"
+   },
+   "place": {
+    "en": "Sea of Galilee",
+    "uk": "Галилейське море",
+    "pl": "Jezioro Galilejskie",
+    "ru": "Галилейское море",
+    "fr": "Lac de Galilée",
+    "de": "See Genezareth",
+    "es": "Mar de Galilea",
+    "pt": "Mar da Galileia"
+   },
+   "lines": {
+    "en": [
+     "In the evening, Jesus and his disciples set out across the lake in a boat.",
+     "A great storm arose, and the waves broke into the boat while Jesus slept.",
+     "The disciples woke him, afraid that they were going to die.",
+     "He rebuked the wind and the waves, and there was a great calm."
+    ],
+    "uk": [
+     "Увечері Ісус і Його учні відпливли через озеро в човні.",
+     "Здійнялася велика буря, хвилі заливали човен, а Ісус спав.",
+     "Учні розбудили Його, налякані, що загинуть.",
+     "Він докорив вітрові й хвилям, і настала велика тиша."
+    ],
+    "pl": [
+     "Wieczorem Jezus i uczniowie wypłynęli łodzią na drugą stronę jeziora.",
+     "Wybuchła wielka burza, a fale wlewały się do łodzi, gdy Jezus spał.",
+     "Uczniowie obudzili Go, przerażeni, że zginą.",
+     "Zgromił wiatr i fale i nastała wielka cisza."
+    ],
+    "ru": [
+     "Вечером Иисус и его ученики отплыли на лодке на другой берег озера.",
+     "Поднялась сильная буря, волны заливали лодку, а Иисус спал.",
+     "Ученики разбудили его, испугавшись, что погибнут.",
+     "Он запретил ветру и волнам, и наступила великая тишина."
+    ],
+    "fr": [
+     "Le soir venu, Jésus et ses disciples partirent en barque pour traverser le lac.",
+     "Une grande tempête se leva, et les vagues se jetaient dans la barque, tandis que Jésus dormait.",
+     "Les disciples le réveillèrent, effrayés à l’idée de mourir.",
+     "Il menaça le vent et les vagues, et il se fit un grand calme."
+    ],
+    "de": [
+     "Am Abend fuhren Jesus und seine Jünger in einem Boot über den See.",
+     "Ein gewaltiger Sturm brach los, und die Wellen schlugen ins Boot, während Jesus schlief.",
+     "Die Jünger weckten ihn, voller Angst, dass sie untergehen würden.",
+     "Er gebot dem Wind und den Wellen, und es wurde ganz still."
+    ],
+    "es": [
+     "Al atardecer, Jesús y sus discípulos cruzaron el lago en una barca.",
+     "Se levantó una gran tormenta, y las olas entraban en la barca mientras Jesús dormía.",
+     "Los discípulos lo despertaron, con miedo de morir.",
+     "Él reprendió al viento y a las olas, y vino una gran calma."
+    ],
+    "pt": [
+     "Ao entardecer, Jesus e seus discípulos partiram num barco para a outra margem do lago.",
+     "Levantou-se uma grande tempestade, e as ondas invadiam o barco enquanto Jesus dormia.",
+     "Os discípulos o acordaram, com medo de morrer.",
+     "Ele repreendeu o vento e as ondas, e houve uma grande calmaria."
+    ]
+   },
+   "question": {
+    "en": "What storm would you ask Jesus to calm today?",
+    "uk": "Яку бурю у вашому житті Ісус міг би сьогодні вгамувати?",
+    "pl": "O uciszenie jakiej burzy prosisz dziś Jezusa?",
+    "ru": "О какой буре вы попросили бы Иисуса сегодня?",
+    "fr": "Quelle tempête aimeriez-vous demander à Jésus d’apaiser aujourd’hui ?",
+    "de": "Welchen Sturm möchtest du heute Jesus bitten zu stillen?",
+    "es": "¿Qué tormenta le pedirías hoy a Jesús que calme?",
+    "pt": "Que tempestade você pediria a Jesus que acalmasse hoje?"
+   }
+  },
+  {
+   "id": "jairus",
+   "number": 21,
+   "ref": "MRK 5:36",
+   "chapter": "MRK 5",
+   "title": {
+    "en": "Jairus’s daughter",
+    "uk": "Дочка Яіра",
+    "pl": "Córka Jaira",
+    "ru": "Дочь Иаира",
+    "fr": "La fille de Jaïre",
+    "de": "Die Tochter des Jaïrus",
+    "es": "La hija de Jairo",
+    "pt": "A filha de Jairo"
+   },
+   "place": {
+    "en": "Sea of Galilee",
+    "uk": "Галилейське море",
+    "pl": "Jezioro Galilejskie",
+    "ru": "Галилейское море",
+    "fr": "Lac de Galilée",
+    "de": "See Genezareth",
+    "es": "Mar de Galilea",
+    "pt": "Mar da Galileia"
+   },
+   "lines": {
+    "en": [
+     "Jairus, a leader of the synagogue, begged Jesus to come, because his little daughter was dying.",
+     "On the way, a woman who had been ill for twelve years touched his cloak and was healed.",
+     "Then word came that the girl had died, but Jesus told Jairus not to fear, only to believe.",
+     "He took her by the hand and told her to get up, and she rose and walked."
+    ],
+    "uk": [
+     "Яір, начальник синагоги, благав Ісуса прийти, бо його маленька дочка помирала.",
+     "Дорогою жінка, що дванадцять років хворіла, доторкнулася до Його одягу й зцілилася.",
+     "Потім прийшла вістка, що дівчинка померла, але Ісус сказав Яірові не боятися, тільки вірити.",
+     "Він узяв її за руку й наказав їй встати, і вона піднялася та пішла."
+    ],
+    "pl": [
+     "Jair, przełożony synagogi, błagał Jezusa, by przyszedł, bo jego mała córeczka umierała.",
+     "W drodze kobieta, która chorowała od dwunastu lat, dotknęła Jego płaszcza i została uzdrowiona.",
+     "Potem przyszła wieść, że dziewczynka umarła, lecz Jezus powiedział Jairowi, by się nie bał, tylko wierzył.",
+     "Wziął ją za rękę i kazał jej wstać, a ona wstała i chodziła."
+    ],
+    "ru": [
+     "Иаир, начальник синагоги, умолял Иисуса прийти, потому что его маленькая дочь умирала.",
+     "По дороге женщина, болевшая двенадцать лет, коснулась его одежды и исцелилась.",
+     "Потом пришла весть, что девочка умерла, но Иисус сказал Иаиру не бояться, а только верить.",
+     "Он взял её за руку и велел встать, и она поднялась и пошла."
+    ],
+    "fr": [
+     "Jaïre, un chef de synagogue, supplia Jésus de venir, car sa petite fille était mourante.",
+     "En chemin, une femme malade depuis douze ans toucha son manteau et fut guérie.",
+     "Puis on vint annoncer que la petite était morte, mais Jésus dit à Jaïre de ne pas craindre, seulement de croire.",
+     "Il la prit par la main et lui dit de se lever, et elle se leva et marcha."
+    ],
+    "de": [
+     "Jaïrus, ein Vorsteher der Synagoge, bat Jesus inständig zu kommen, denn seine kleine Tochter lag im Sterben.",
+     "Unterwegs berührte eine Frau, die zwölf Jahre krank gewesen war, sein Gewand und wurde gesund.",
+     "Dann kam die Nachricht, das Mädchen sei gestorben, aber Jesus sagte Jaïrus, er solle sich nicht fürchten, nur glauben.",
+     "Er nahm sie bei der Hand und sagte ihr, sie solle aufstehen, und sie stand auf und ging umher."
+    ],
+    "es": [
+     "Jairo, un jefe de la sinagoga, rogó a Jesús que fuera, porque su hijita se estaba muriendo.",
+     "En el camino, una mujer que llevaba doce años enferma tocó su manto y quedó sana.",
+     "Entonces llegó la noticia de que la niña había muerto, pero Jesús dijo a Jairo que no temiera, que solo creyera.",
+     "La tomó de la mano y le dijo que se levantara, y ella se puso en pie y caminó."
+    ],
+    "pt": [
+     "Jairo, chefe da sinagoga, implorou a Jesus que fosse, porque sua filhinha estava morrendo.",
+     "No caminho, uma mulher doente havia doze anos tocou o manto de Jesus e foi curada.",
+     "Então veio a notícia de que a menina tinha morrido, mas Jesus disse a Jairo que não temesse, apenas cresse.",
+     "Tomou-a pela mão e mandou que se levantasse, e ela se ergueu e andou."
+    ]
+   },
+   "question": {
+    "en": "What fear could you give to Jesus today?",
+    "uk": "Який страх ви можете віддати Ісусові сьогодні?",
+    "pl": "Jaki lęk możesz dziś oddać Jezusowi?",
+    "ru": "Какой свой страх вы можете сегодня отдать Иисусу?",
+    "fr": "Quelle peur pourriez-vous confier à Jésus aujourd’hui ?",
+    "de": "Welche Angst könntest du heute Jesus anvertrauen?",
+    "es": "¿Qué miedo podrías entregarle hoy a Jesús?",
+    "pt": "Que medo você poderia entregar a Jesus hoje?"
+   }
+  },
+  {
+   "id": "five-thousand",
+   "number": 22,
+   "ref": "JHN 6:35",
+   "chapter": "JHN 6",
+   "title": {
+    "en": "Bread for five thousand",
+    "uk": "Хліб для п’яти тисяч",
+    "pl": "Chleb dla pięciu tysięcy",
+    "ru": "Хлеб для пяти тысяч",
+    "fr": "Du pain pour cinq mille personnes",
+    "de": "Brot für fünftausend",
+    "es": "Pan para cinco mil",
+    "pt": "Pão para cinco mil"
+   },
+   "place": {
+    "en": "Near Bethsaida",
+    "uk": "Поблизу Віфсаїди",
+    "pl": "Okolice Betsaidy",
+    "ru": "Близ Вифсаиды",
+    "fr": "Près de Bethsaïda",
+    "de": "Nahe Betsaida",
+    "es": "Cerca de Betsaida",
+    "pt": "Perto de Betsaida"
+   },
+   "lines": {
+    "en": [
+     "A great crowd followed Jesus to a remote place, and evening came.",
+     "A boy there had five barley loaves and two fish.",
+     "Jesus gave thanks and gave out the bread, and everyone ate as much as they wanted.",
+     "Twelve baskets of leftovers were gathered. Later he told them that he himself is the bread of life."
+    ],
+    "uk": [
+     "Великий натовп пішов за Ісусом у безлюдне місце, і наближався вечір.",
+     "У одного хлопчика там було п’ять ячних хлібів і дві рибини.",
+     "Ісус подякував, роздав хліб, і всі їли досхочу.",
+     "Назбирали дванадцять кошиків залишків. Пізніше Він сказав їм, що Сам є хлібом життя."
+    ],
+    "pl": [
+     "Wielki tłum poszedł za Jezusem na pustkowie i zapadał wieczór.",
+     "Był tam chłopiec, który miał pięć chlebów jęczmiennych i dwie ryby.",
+     "Jezus dał dzięki i rozdawał chleb, a wszyscy jedli, ile chcieli.",
+     "Zebrano dwanaście koszy resztek. Później powiedział im, że sam jest chlebem życia."
+    ],
+    "ru": [
+     "Большая толпа пошла за Иисусом в безлюдное место, и наступил вечер.",
+     "У одного мальчика там были пять ячменных хлебов и две рыбки.",
+     "Иисус возблагодарил Бога и раздал хлеб, и все ели досыта.",
+     "Собрали двенадцать корзин остатков. Позже он сказал им, что сам он хлеб жизни."
+    ],
+    "fr": [
+     "Une grande foule suivit Jésus dans un endroit isolé, et le soir vint.",
+     "Un garçon avait là cinq pains d’orge et deux poissons.",
+     "Jésus rendit grâce et distribua le pain, et tous mangèrent autant qu’ils voulaient.",
+     "On ramassa douze paniers de restes. Plus tard, il leur dit qu’il est lui-même le pain de la vie."
+    ],
+    "de": [
+     "Eine große Menge folgte Jesus an einen einsamen Ort, und es wurde Abend.",
+     "Ein Junge dort hatte fünf Gerstenbrote und zwei Fische.",
+     "Jesus dankte und teilte das Brot aus, und alle aßen, so viel sie wollten.",
+     "Zwölf Körbe voller Reste wurden eingesammelt. Später sagte er ihnen, dass er selbst das Brot des Lebens ist."
+    ],
+    "es": [
+     "Una gran multitud siguió a Jesús a un lugar apartado, y se hizo tarde.",
+     "Allí había un muchacho con cinco panes de cebada y dos peces.",
+     "Jesús dio gracias y repartió el pan, y todos comieron hasta quedar satisfechos.",
+     "Se recogieron doce canastos con lo que sobró. Más tarde les dijo que él mismo es el pan de vida."
+    ],
+    "pt": [
+     "Uma grande multidão seguiu Jesus até um lugar deserto, e a tarde chegou.",
+     "Ali havia um menino com cinco pães de cevada e dois peixes.",
+     "Jesus deu graças e distribuiu o pão, e todos comeram o quanto quiseram.",
+     "Recolheram doze cestos de sobras. Mais tarde, ele lhes disse que ele mesmo é o pão da vida."
+    ]
+   },
+   "question": {
+    "en": "What small thing do you have that Jesus could bless?",
+    "uk": "Що маленьке є у вас, що Ісус міг би поблагословити?",
+    "pl": "Co małego masz, co Jezus mógłby pobłogosławić?",
+    "ru": "Что малое есть у вас, что Иисус может благословить?",
+    "fr": "Quelle petite chose avez-vous que Jésus pourrait bénir ?",
+    "de": "Was Kleines hast du, das Jesus segnen könnte?",
+    "es": "¿Qué cosa pequeña tienes que Jesús podría bendecir?",
+    "pt": "Que coisa pequena você tem que Jesus poderia abençoar?"
+   }
+  },
+  {
+   "id": "water-walk",
+   "number": 23,
+   "ref": "MAT 14:27",
+   "chapter": "MAT 14",
+   "title": {
+    "en": "Walking on the water",
+    "uk": "Хода по воді",
+    "pl": "Chodzenie po wodzie",
+    "ru": "Хождение по воде",
+    "fr": "Marcher sur l’eau",
+    "de": "Jesus geht über das Wasser",
+    "es": "Caminando sobre el agua",
+    "pt": "Andando sobre as águas"
+   },
+   "place": {
+    "en": "Sea of Galilee",
+    "uk": "Галилейське море",
+    "pl": "Jezioro Galilejskie",
+    "ru": "Галилейское море",
+    "fr": "Lac de Galilée",
+    "de": "See Genezareth",
+    "es": "Mar de Galilea",
+    "pt": "Mar da Galileia"
+   },
+   "lines": {
+    "en": [
+     "At night, far from land, the disciples’ boat was battered by the waves.",
+     "Jesus came to them, walking on the sea, and they cried out in fear.",
+     "He told them to take heart and not be afraid. Peter stepped out of the boat and walked toward him.",
+     "When Peter saw the wind, he began to sink, and Jesus reached out his hand and caught him."
+    ],
+    "uk": [
+     "Уночі, далеко від берега, човен учнів кидали хвилі.",
+     "Ісус ішов до них по морю, і вони закричали від страху.",
+     "Він сказав їм бути сміливими й не боятися. Петро вийшов із човна й пішов до Нього.",
+     "Побачивши вітер, Петро почав тонути, а Ісус простягнув руку й підхопив його."
+    ],
+    "pl": [
+     "W nocy, daleko od brzegu, fale miotały łodzią uczniów.",
+     "Jezus przyszedł do nich, idąc po jeziorze, a oni krzyknęli ze strachu.",
+     "Powiedział im, żeby nabrali odwagi i się nie bali. Piotr wyszedł z łodzi i ruszył ku Niemu.",
+     "Gdy Piotr zobaczył wiatr, zaczął tonąć, a Jezus wyciągnął rękę i go chwycił."
+    ],
+    "ru": [
+     "Ночью, далеко от берега, лодку учеников била волна.",
+     "Иисус пришёл к ним, идя по морю, и они закричали от страха.",
+     "Он сказал им ободриться и не бояться. Пётр вышел из лодки и пошёл к нему.",
+     "Увидев ветер, Пётр начал тонуть, и Иисус протянул руку и поддержал его."
+    ],
+    "fr": [
+     "La nuit, loin de la terre, la barque des disciples était battue par les vagues.",
+     "Jésus vint vers eux en marchant sur la mer, et ils crièrent de peur.",
+     "Il leur dit d’avoir confiance et de ne pas craindre. Pierre sortit de la barque et marcha vers lui.",
+     "Quand Pierre vit le vent, il commença à s’enfoncer, et Jésus lui tendit la main et le saisit."
+    ],
+    "de": [
+     "Nachts, weit vom Land, wurde das Boot der Jünger von den Wellen hin und her geworfen.",
+     "Jesus kam zu ihnen, über den See gehend, und sie schrien vor Angst.",
+     "Er sagte ihnen, sie sollten Mut fassen und sich nicht fürchten. Petrus stieg aus dem Boot und ging auf ihn zu.",
+     "Als Petrus den Wind sah, begann er zu sinken, und Jesus streckte die Hand aus und hielt ihn fest."
+    ],
+    "es": [
+     "De noche, lejos de la orilla, las olas golpeaban la barca de los discípulos.",
+     "Jesús fue hacia ellos caminando sobre el mar, y ellos gritaron de miedo.",
+     "Les dijo que tuvieran ánimo y no temieran. Pedro bajó de la barca y caminó hacia él.",
+     "Cuando Pedro vio el viento, comenzó a hundirse, y Jesús le tendió la mano y lo sostuvo."
+    ],
+    "pt": [
+     "De noite, longe da terra, o barco dos discípulos era sacudido pelas ondas.",
+     "Jesus foi até eles, andando sobre o mar, e eles gritaram de medo.",
+     "Ele lhes disse que tivessem coragem e não temessem. Pedro saiu do barco e andou na direção dele.",
+     "Quando Pedro viu o vento, começou a afundar, e Jesus estendeu a mão e o segurou."
+    ]
+   },
+   "question": {
+    "en": "Where do you need Jesus to catch you today?",
+    "uk": "Де вам сьогодні потрібно, щоб Ісус підхопив вас?",
+    "pl": "Gdzie potrzebujesz dziś ręki Jezusa, która cię chwyci?",
+    "ru": "Где вам сегодня особенно нужна рука Иисуса?",
+    "fr": "Où avez-vous besoin que Jésus vous rattrape aujourd’hui ?",
+    "de": "Wo brauchst du heute, dass Jesus dich hält?",
+    "es": "¿En qué necesitas hoy que Jesús te sostenga?",
+    "pt": "Onde você precisa que Jesus segure você hoje?"
+   }
+  },
+  {
+   "id": "confession",
+   "number": 24,
+   "ref": "MAT 16:16",
+   "chapter": "MAT 16",
+   "title": {
+    "en": "Who do you say I am?",
+    "uk": "А ви за кого Мене маєте?",
+    "pl": "A wy za kogo Mnie uważacie?",
+    "ru": "А вы кем меня считаете?",
+    "fr": "Et toi, qui dis-tu que je suis ?",
+    "de": "Wer, sagst du, bin ich?",
+    "es": "¿Quién dices que soy yo?",
+    "pt": "Quem vocês dizem que eu sou?"
+   },
+   "place": {
+    "en": "Caesarea Philippi",
+    "uk": "Кесарія Пилипова",
+    "pl": "Cezarea Filipowa",
+    "ru": "Кесария Филиппова",
+    "fr": "Césarée de Philippe",
+    "de": "Cäsarea Philippi",
+    "es": "Cesarea de Filipo",
+    "pt": "Cesareia de Filipe"
+   },
+   "lines": {
+    "en": [
+     "Near Caesarea Philippi, Jesus asked his disciples who people said he was.",
+     "They told him: John the Baptist, Elijah, or one of the prophets.",
+     "Then he asked them: but who do you say that I am?",
+     "Peter answered that he is the Christ, the Son of the living God."
+    ],
+    "uk": [
+     "Поблизу Кесарії Пилипової Ісус запитав учнів, за кого люди Його мають.",
+     "Вони відповіли: за Івана Хрестителя, за Іллю або за одного з пророків.",
+     "Тоді Він запитав їх: «А ви за кого Мене маєте?»",
+     "Петро відповів, що Він — Христос, Син Бога живого."
+    ],
+    "pl": [
+     "W pobliżu Cezarei Filipowej Jezus zapytał uczniów, za kogo uważają Go ludzie.",
+     "Odpowiedzieli: za Jana Chrzciciela, Eliasza albo jednego z proroków.",
+     "Wtedy zapytał ich: „A wy za kogo Mnie uważacie?”",
+     "Piotr odpowiedział, że Jezus jest Chrystusem, Synem Boga żywego."
+    ],
+    "ru": [
+     "Близ Кесарии Филипповой Иисус спросил учеников, за кого люди его почитают.",
+     "Они ответили: за Иоанна Крестителя, за Илию или за одного из пророков.",
+     "Тогда он спросил их: а вы за кого меня почитаете?",
+     "Пётр ответил, что он Христос, Сын Бога живого."
+    ],
+    "fr": [
+     "Près de Césarée de Philippe, Jésus demanda à ses disciples qui, selon les gens, il était.",
+     "Ils lui répondirent : Jean le Baptiste, Élie, ou l’un des prophètes.",
+     "Alors il leur demanda : et vous, qui dites-vous que je suis ?",
+     "Pierre répondit qu’il est le Christ, le Fils du Dieu vivant."
+    ],
+    "de": [
+     "In der Nähe von Cäsarea Philippi fragte Jesus seine Jünger, wer die Leute sagten, dass er sei.",
+     "Sie sagten ihm: Johannes der Täufer, Elija oder einer der Propheten.",
+     "Da fragte er sie: Ihr aber, wer sagt ihr, dass ich bin?",
+     "Petrus antwortete, er sei der Christus, der Sohn des lebendigen Gottes."
+    ],
+    "es": [
+     "Cerca de Cesarea de Filipo, Jesús preguntó a sus discípulos quién decía la gente que era.",
+     "Le dijeron: Juan el Bautista, Elías o uno de los profetas.",
+     "Entonces les preguntó: y ustedes, ¿quién dicen que soy yo?",
+     "Pedro respondió que él es el Cristo, el Hijo del Dios vivo."
+    ],
+    "pt": [
+     "Perto de Cesareia de Filipe, Jesus perguntou aos discípulos quem o povo dizia que ele era.",
+     "Eles responderam: João Batista, Elias ou um dos profetas.",
+     "Então ele lhes perguntou: e vocês, quem dizem que eu sou?",
+     "Pedro respondeu que ele é o Cristo, o Filho do Deus vivo."
+    ]
+   },
+   "question": {
+    "en": "Who is Jesus to you, in your own words?",
+    "uk": "Ким є для вас Ісус, вашими власними словами?",
+    "pl": "Kim jest dla ciebie Jezus, twoimi własnymi słowami?",
+    "ru": "Кто для вас Иисус, вашими словами?",
+    "fr": "Qui est Jésus pour vous, avec vos propres mots ?",
+    "de": "Wer ist Jesus für dich, mit deinen eigenen Worten?",
+    "es": "¿Quién es Jesús para ti, con tus propias palabras?",
+    "pt": "Quem é Jesus para você, com as suas próprias palavras?"
+   }
+  },
+  {
+   "id": "transfiguration",
+   "number": 25,
+   "ref": "MAT 17:5",
+   "chapter": "MAT 17",
+   "title": {
+    "en": "On the mountain of light",
+    "uk": "На горі світла",
+    "pl": "Na górze światła",
+    "ru": "На горе света",
+    "fr": "Sur la montagne de lumière",
+    "de": "Auf dem Berg des Lichts",
+    "es": "En el monte de la luz",
+    "pt": "No monte da luz"
+   },
+   "place": {
+    "en": "Mount Tabor",
+    "uk": "Гора Фавор",
+    "pl": "Góra Tabor",
+    "ru": "Гора Фавор",
+    "fr": "Mont Thabor",
+    "de": "Berg Tabor",
+    "es": "Monte Tabor",
+    "pt": "Monte Tabor"
+   },
+   "lines": {
+    "en": [
+     "Jesus took Peter, James and John up a high mountain.",
+     "There he was transfigured: his face shone like the sun, and his clothes became white as light.",
+     "Moses and Elijah appeared and talked with him.",
+     "A bright cloud covered them, and the Father’s voice said: listen to him."
+    ],
+    "uk": [
+     "Ісус узяв Петра, Якова та Івана на високу гору.",
+     "Там Він преобразився: Його обличчя засяяло, мов сонце, а одяг став білим, як світло.",
+     "Явилися Мойсей та Ілля й розмовляли з Ним.",
+     "Світла хмара огорнула їх, і голос Отця сказав: «Слухайте Його»."
+    ],
+    "pl": [
+     "Jezus wziął Piotra, Jakuba i Jana na wysoką górę.",
+     "Tam się przemienił: Jego twarz zajaśniała jak słońce, a szaty stały się białe jak światło.",
+     "Ukazali się Mojżesz i Eliasz i rozmawiali z Nim.",
+     "Jasny obłok ich osłonił, a głos Ojca powiedział: „Jego słuchajcie”."
+    ],
+    "ru": [
+     "Иисус взял Петра, Иакова и Иоанна и взошёл с ними на высокую гору.",
+     "Там он преобразился: лицо его просияло, как солнце, а одежды стали белыми, как свет.",
+     "Явились Моисей и Илия и беседовали с ним.",
+     "Светлое облако осенило их, и голос Отца сказал: его слушайте."
+    ],
+    "fr": [
+     "Jésus emmena Pierre, Jacques et Jean sur une haute montagne.",
+     "Là, il fut transfiguré : son visage brilla comme le soleil, et ses vêtements devinrent blancs comme la lumière.",
+     "Moïse et Élie apparurent et s’entretinrent avec lui.",
+     "Une nuée lumineuse les couvrit, et la voix du Père dit : écoutez-le."
+    ],
+    "de": [
+     "Jesus nahm Petrus, Jakobus und Johannes mit auf einen hohen Berg.",
+     "Dort wurde er verklärt: Sein Gesicht leuchtete wie die Sonne, und seine Kleider wurden weiß wie das Licht.",
+     "Mose und Elija erschienen und sprachen mit ihm.",
+     "Eine leuchtende Wolke überschattete sie, und die Stimme des Vaters sagte: Auf ihn sollt ihr hören."
+    ],
+    "es": [
+     "Jesús llevó a Pedro, Santiago y Juan a un monte alto.",
+     "Allí se transfiguró: su rostro brilló como el sol, y sus vestiduras se volvieron blancas como la luz.",
+     "Moisés y Elías aparecieron y hablaron con él.",
+     "Una nube luminosa los cubrió, y la voz del Padre dijo: escúchenlo."
+    ],
+    "pt": [
+     "Jesus levou Pedro, Tiago e João a um monte alto.",
+     "Ali ele foi transfigurado: seu rosto brilhou como o sol, e suas roupas ficaram brancas como a luz.",
+     "Moisés e Elias apareceram e conversaram com ele.",
+     "Uma nuvem luminosa os cobriu, e a voz do Pai disse: escutem o meu Filho."
+    ]
+   },
+   "question": {
+    "en": "What helps you listen to Jesus on a noisy day?",
+    "uk": "Що допомагає вам слухати Ісуса в галасливий день?",
+    "pl": "Co pomaga ci słuchać Jezusa w hałaśliwy dzień?",
+    "ru": "Что помогает вам слушать Иисуса в шумный день?",
+    "fr": "Qu’est-ce qui vous aide à écouter Jésus quand la journée est bruyante ?",
+    "de": "Was hilft dir, an einem lauten Tag auf Jesus zu hören?",
+    "es": "¿Qué te ayuda a escuchar a Jesús en un día lleno de ruido?",
+    "pt": "O que ajuda você a escutar Jesus num dia barulhento?"
+   }
+  },
+  {
+   "id": "good-samaritan",
+   "number": 26,
+   "ref": "LUK 10:37",
+   "chapter": "LUK 10",
+   "title": {
+    "en": "The good Samaritan",
+    "uk": "Добрий самарянин",
+    "pl": "Dobry Samarytanin",
+    "ru": "Добрый самарянин",
+    "fr": "Le bon Samaritain",
+    "de": "Der barmherzige Samariter",
+    "es": "El buen samaritano",
+    "pt": "O bom samaritano"
+   },
+   "place": {
+    "en": "The road to Jericho",
+    "uk": "Дорога до Єрихона",
+    "pl": "Droga do Jerycha",
+    "ru": "Дорога в Иерихон",
+    "fr": "La route de Jéricho",
+    "de": "Der Weg nach Jericho",
+    "es": "El camino a Jericó",
+    "pt": "A estrada para Jericó"
+   },
+   "lines": {
+    "en": [
+     "A lawyer asked Jesus: who is my neighbour?",
+     "Jesus told of a man beaten by robbers and left half dead on the road to Jericho.",
+     "A priest and a Levite passed by, but a Samaritan stopped, bandaged his wounds and paid for his care.",
+     "Jesus asked who had been a neighbour to him, and told the lawyer to go and do likewise."
+    ],
+    "uk": [
+     "Законник запитав Ісуса: «Хто мій ближній?»",
+     "Ісус розповів про чоловіка, якого побили розбійники й залишили напівмертвим на дорозі до Єрихона.",
+     "Священик і левіт пройшли повз, але самарянин зупинився, перев’язав його рани й заплатив за догляд.",
+     "Ісус запитав, хто став ближнім тому чоловікові, і наказав законникові йти й чинити так само."
+    ],
+    "pl": [
+     "Uczony w Prawie zapytał Jezusa: „Kto jest moim bliźnim?”",
+     "Jezus opowiedział o człowieku pobitym przez zbójców i zostawionym na pół umarłego na drodze do Jerycha.",
+     "Kapłan i lewita przeszli obok, ale Samarytanin zatrzymał się, opatrzył jego rany i zapłacił za opiekę nad nim.",
+     "Jezus zapytał, kto okazał się bliźnim tego człowieka, i kazał uczonemu pójść i czynić tak samo."
+    ],
+    "ru": [
+     "Законник спросил Иисуса: кто мой ближний?",
+     "Иисус рассказал о человеке, которого избили разбойники и оставили полумёртвым на дороге в Иерихон.",
+     "Священник и левит прошли мимо, а самарянин остановился, перевязал раны и заплатил за уход.",
+     "Иисус спросил, кто был ближним тому человеку, и велел законнику идти и поступать так же."
+    ],
+    "fr": [
+     "Un docteur de la Loi demanda à Jésus : qui est mon prochain ?",
+     "Jésus raconta l’histoire d’un homme roué de coups par des brigands et laissé à moitié mort sur la route de Jéricho.",
+     "Un prêtre et un lévite passèrent à côté, mais un Samaritain s’arrêta, soigna ses blessures et paya pour qu’on s’occupe de lui.",
+     "Jésus demanda lequel s’était montré le prochain de cet homme, et dit au docteur de la Loi d’aller et de faire de même."
+    ],
+    "de": [
+     "Ein Gesetzeslehrer fragte Jesus: Wer ist mein Nächster?",
+     "Jesus erzählte von einem Mann, den Räuber geschlagen und halb tot auf dem Weg nach Jericho liegen gelassen hatten.",
+     "Ein Priester und ein Levit gingen vorbei, aber ein Samariter blieb stehen, verband seine Wunden und bezahlte für seine Pflege.",
+     "Jesus fragte, wer ihm der Nächste gewesen sei, und sagte dem Gesetzeslehrer, er solle hingehen und ebenso handeln."
+    ],
+    "es": [
+     "Un maestro de la Ley preguntó a Jesús: ¿quién es mi prójimo?",
+     "Jesús habló de un hombre golpeado por unos ladrones y dejado medio muerto en el camino a Jericó.",
+     "Pasaron de largo un sacerdote y un levita, pero un samaritano se detuvo, le vendó las heridas y pagó su cuidado.",
+     "Jesús preguntó quién había sido prójimo de aquel hombre, y dijo al maestro de la Ley que fuera y hiciera lo mismo."
+    ],
+    "pt": [
+     "Um doutor da Lei perguntou a Jesus: quem é o meu próximo?",
+     "Jesus contou de um homem espancado por assaltantes e deixado quase morto na estrada para Jericó.",
+     "Um sacerdote e um levita passaram adiante, mas um samaritano parou, cuidou das feridas dele e pagou pelo seu tratamento.",
+     "Jesus perguntou quem tinha sido o próximo daquele homem e disse ao doutor da Lei que fosse e fizesse o mesmo."
+    ]
+   },
+   "question": {
+    "en": "Who is the neighbour God is putting on your road this week?",
+    "uk": "Кого Бог ставить цього тижня на вашому шляху як ближнього?",
+    "pl": "Kogo Bóg stawia w tym tygodniu na twojej drodze jako bliźniego?",
+    "ru": "Кого Бог ставит на вашу дорогу как ближнего на этой неделе?",
+    "fr": "Qui est le prochain que Dieu met sur votre route cette semaine ?",
+    "de": "Wer ist der Nächste, den Gott diese Woche auf deinen Weg stellt?",
+    "es": "¿Quién es el prójimo que Dios pone en tu camino esta semana?",
+    "pt": "Quem é o próximo que Deus está colocando no seu caminho esta semana?"
+   }
+  },
+  {
+   "id": "martha-mary",
+   "number": 27,
+   "ref": "LUK 10:42",
+   "chapter": "LUK 10",
+   "title": {
+    "en": "Martha and Mary",
+    "uk": "Марта і Марія",
+    "pl": "Marta i Maria",
+    "ru": "Марфа и Мария",
+    "fr": "Marthe et Marie",
+    "de": "Marta und Maria",
+    "es": "Marta y María",
+    "pt": "Marta e Maria"
+   },
+   "place": {
+    "en": "Bethany",
+    "uk": "Віфанія",
+    "pl": "Betania",
+    "ru": "Вифания",
+    "fr": "Béthanie",
+    "de": "Betanien",
+    "es": "Betania",
+    "pt": "Betânia"
+   },
+   "lines": {
+    "en": [
+     "Martha welcomed Jesus into her home and was busy with much serving.",
+     "Her sister Mary sat at the Lord’s feet, listening to his word.",
+     "Martha asked Jesus to tell Mary to help her.",
+     "Jesus answered that she was anxious and troubled about many things, but one thing is needed."
+    ],
+    "uk": [
+     "Марта прийняла Ісуса в своєму домі й клопоталася про велике служіння.",
+     "Її сестра Марія сиділа біля ніг Господа й слухала Його слово.",
+     "Марта попросила Ісуса сказати Марії, щоб та допомогла їй.",
+     "Ісус відповів, що вона турбується й журиться про багато чого, а потрібне лише одне."
+    ],
+    "pl": [
+     "Marta przyjęła Jezusa w swoim domu i krzątała się, wiele usługując.",
+     "Jej siostra Maria usiadła u stóp Pana i słuchała Jego słowa.",
+     "Marta poprosiła Jezusa, by powiedział Marii, żeby jej pomogła.",
+     "Jezus odpowiedział, że Marta martwi się i niepokoi o wiele rzeczy, ale potrzeba tylko jednego."
+    ],
+    "ru": [
+     "Марфа приняла Иисуса в своём доме и была занята множеством забот.",
+     "Её сестра Мария села у ног Господа и слушала его слово.",
+     "Марфа попросила Иисуса сказать Марии, чтобы она ей помогла.",
+     "Иисус ответил, что она беспокоится и суетится о многом, а нужно только одно."
+    ],
+    "fr": [
+     "Marthe accueillit Jésus chez elle et s’affairait à de nombreux services.",
+     "Sa sœur Marie s’était assise aux pieds du Seigneur et écoutait sa parole.",
+     "Marthe demanda à Jésus de dire à Marie de l’aider.",
+     "Jésus répondit qu’elle s’inquiétait et s’agitait pour beaucoup de choses, mais qu’une seule est nécessaire."
+    ],
+    "de": [
+     "Marta nahm Jesus in ihrem Haus auf und war mit vielem Dienen beschäftigt.",
+     "Ihre Schwester Maria setzte sich dem Herrn zu Füßen und hörte auf sein Wort.",
+     "Marta bat Jesus, Maria zu sagen, sie solle ihr helfen.",
+     "Jesus antwortete, sie sei besorgt und aufgeregt um vieles, aber nur eines sei nötig."
+    ],
+    "es": [
+     "Marta recibió a Jesús en su casa y andaba ocupada en muchos quehaceres.",
+     "Su hermana María se sentó a los pies del Señor, escuchando su palabra.",
+     "Marta pidió a Jesús que dijera a María que la ayudara.",
+     "Jesús respondió que ella andaba inquieta y preocupada por muchas cosas, pero que solo una es necesaria."
+    ],
+    "pt": [
+     "Marta recebeu Jesus em sua casa e estava ocupada com muito serviço.",
+     "Sua irmã Maria sentou-se aos pés do Senhor, ouvindo a sua palavra.",
+     "Marta pediu a Jesus que dissesse a Maria que a ajudasse.",
+     "Jesus respondeu que ela andava ansiosa e agitada com muitas coisas, mas uma só é necessária."
+    ]
+   },
+   "question": {
+    "en": "Could you sit at Jesus’ feet for five quiet minutes today?",
+    "uk": "Чи знайдеться у вас сьогодні п’ять тихих хвилин, щоб посидіти біля ніг Ісуса?",
+    "pl": "Czy możesz dziś usiąść u stóp Jezusa na pięć spokojnych minut?",
+    "ru": "Найдётся ли сегодня пять тихих минут, чтобы посидеть у ног Иисуса?",
+    "fr": "Pourriez-vous vous asseoir aux pieds de Jésus cinq minutes de silence aujourd’hui ?",
+    "de": "Könntest du heute fünf stille Minuten zu Jesu Füßen sitzen?",
+    "es": "¿Podrías sentarte hoy cinco minutos tranquilos a los pies de Jesús?",
+    "pt": "Você poderia sentar-se aos pés de Jesus por cinco minutos de silêncio hoje?"
+   }
+  },
+  {
+   "id": "prodigal-son",
+   "number": 28,
+   "ref": "LUK 15:20",
+   "chapter": "LUK 15",
+   "title": {
+    "en": "The prodigal son",
+    "uk": "Блудний син",
+    "pl": "Syn marnotrawny",
+    "ru": "Блудный сын",
+    "fr": "Le fils prodigue",
+    "de": "Der verlorene Sohn",
+    "es": "El hijo pródigo",
+    "pt": "O filho pródigo"
+   },
+   "place": {
+    "en": "On the way to Jerusalem",
+    "uk": "Дорогою до Єрусалима",
+    "pl": "W drodze do Jerozolimy",
+    "ru": "По дороге в Иерусалим",
+    "fr": "En route vers Jérusalem",
+    "de": "Auf dem Weg nach Jerusalem",
+    "es": "Camino a Jerusalén",
+    "pt": "A caminho de Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "A younger son took his share of his father’s wealth and wasted it far from home.",
+     "Hungry and alone, he came to himself and decided to go back and ask to be a servant.",
+     "While he was still far off, his father saw him, ran to him and embraced him.",
+     "The father dressed him in the best robe and held a feast, for his son was lost and is found."
+    ],
+    "uk": [
+     "Молодший син узяв свою частку батькового майна й змарнував її далеко від дому.",
+     "Голодний і самотній, він отямився й вирішив повернутися та попроситися в слуги.",
+     "Коли він був іще далеко, батько побачив його, побіг назустріч і обійняв.",
+     "Батько вдягнув його в найкращий одяг і влаштував учту, бо його син пропав — і знайшовся."
+    ],
+    "pl": [
+     "Młodszy syn wziął swoją część majątku ojca i roztrwonił ją daleko od domu.",
+     "Głodny i samotny opamiętał się i postanowił wrócić i prosić, by przyjęto go na sługę.",
+     "Gdy był jeszcze daleko, ojciec go zobaczył, pobiegł do niego i objął go.",
+     "Ojciec ubrał go w najlepszą szatę i wyprawił ucztę, bo jego syn był zgubiony, a się odnalazł."
+    ],
+    "ru": [
+     "Младший сын взял свою долю отцовского достояния и растратил её вдали от дома.",
+     "Голодный и одинокий, он опомнился и решил вернуться и попроситься в работники.",
+     "Когда он был ещё далеко, отец увидел его, побежал навстречу и обнял.",
+     "Отец надел на него лучшую одежду и устроил пир, ведь сын его был мёртв и ожил, пропадал и нашёлся."
+    ],
+    "fr": [
+     "Un fils cadet prit sa part de la fortune de son père et la dilapida loin de chez lui.",
+     "Affamé et seul, il rentra en lui-même et décida de retourner demander à être serviteur.",
+     "Alors qu’il était encore loin, son père le vit, courut vers lui et l’embrassa.",
+     "Le père lui fit revêtir le plus beau vêtement et donna un festin, car son fils était perdu et il est retrouvé."
+    ],
+    "de": [
+     "Ein jüngerer Sohn nahm seinen Anteil am Vermögen des Vaters und verschwendete ihn weit weg von zu Hause.",
+     "Hungrig und allein ging er in sich, und er beschloss, zurückzukehren und darum zu bitten, Knecht zu sein.",
+     "Als er noch weit weg war, sah ihn sein Vater, lief ihm entgegen und umarmte ihn.",
+     "Der Vater ließ ihm das beste Gewand anziehen und gab ein Fest, denn sein Sohn war verloren und ist gefunden."
+    ],
+    "es": [
+     "Un hijo menor tomó su parte de la fortuna de su padre y la malgastó lejos de casa.",
+     "Con hambre y solo, entró en razón y decidió volver y pedir ser un siervo.",
+     "Cuando aún estaba lejos, su padre lo vio, corrió hacia él y lo abrazó.",
+     "El padre le puso el mejor manto e hizo una fiesta, porque su hijo estaba perdido y ha sido hallado."
+    ],
+    "pt": [
+     "O filho mais novo pegou a sua parte da herança do pai e a desperdiçou longe de casa.",
+     "Com fome e sozinho, caiu em si e decidiu voltar e pedir para ser um dos empregados.",
+     "Quando ainda estava longe, o pai o viu, correu ao seu encontro e o abraçou.",
+     "O pai o vestiu com a melhor túnica e fez uma festa, pois seu filho estava perdido e foi encontrado."
+    ]
+   },
+   "question": {
+    "en": "What would it mean for you to come home to the Father today?",
+    "uk": "Що означало б для вас сьогодні повернутися додому, до Отця?",
+    "pl": "Co by dla ciebie znaczyło dziś wrócić do domu Ojca?",
+    "ru": "Что для вас значит сегодня вернуться домой, к Отцу?",
+    "fr": "Que signifierait pour vous de revenir aujourd’hui à la maison du Père ?",
+    "de": "Was würde es für dich bedeuten, heute zum Vater heimzukehren?",
+    "es": "¿Qué significaría para ti volver hoy a casa, junto al Padre?",
+    "pt": "O que significaria para você voltar hoje para a casa do Pai?"
+   }
+  },
+  {
+   "id": "born-blind",
+   "number": 29,
+   "ref": "JHN 9:25",
+   "chapter": "JHN 9",
+   "title": {
+    "en": "I was blind, now I see",
+    "uk": "Я був сліпий, а тепер бачу",
+    "pl": "Byłem niewidomy, teraz widzę",
+    "ru": "Был слепым, а теперь вижу",
+    "fr": "J’étais aveugle, maintenant je vois",
+    "de": "Ich war blind, jetzt sehe ich",
+    "es": "Era ciego, ahora veo",
+    "pt": "Eu era cego, agora vejo"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Jesus saw a man who had been blind from birth.",
+     "He made mud, put it on the man’s eyes and told him to wash in the pool of Siloam.",
+     "The man washed and came back seeing, and many people questioned and argued with him.",
+     "Later he met Jesus again, believed in him and worshipped him."
+    ],
+    "uk": [
+     "Ісус побачив чоловіка, сліпого від народження.",
+     "Він зробив глину, помазав нею очі чоловікові й наказав йому вмитися в купелі Силоам.",
+     "Чоловік умився й повернувся зрячим, а багато людей розпитували його й сперечалися з ним.",
+     "Згодом він знову зустрів Ісуса, повірив у Нього й поклонився Йому."
+    ],
+    "pl": [
+     "Jezus zobaczył człowieka niewidomego od urodzenia.",
+     "Zrobił błoto, położył je na oczy tego człowieka i kazał mu obmyć się w sadzawce Siloe.",
+     "Człowiek obmył się i wrócił widząc, a wielu ludzi wypytywało go i spierało się z nim.",
+     "Później spotkał Jezusa ponownie, uwierzył w Niego i oddał Mu pokłon."
+    ],
+    "ru": [
+     "Иисус увидел человека, слепого от рождения.",
+     "Он сделал глину, помазал ею глаза человека и велел ему умыться в купальне Силоам.",
+     "Тот умылся и вернулся зрячим, и многие расспрашивали его и спорили с ним.",
+     "Позже он снова встретил Иисуса, поверил в него и поклонился ему."
+    ],
+    "fr": [
+     "Jésus vit un homme aveugle de naissance.",
+     "Il fit de la boue, la mit sur les yeux de l’homme et lui dit d’aller se laver à la piscine de Siloé.",
+     "L’homme alla se laver et revint voyant, et beaucoup de gens l’interrogèrent et discutèrent avec lui.",
+     "Plus tard, il rencontra Jésus de nouveau, crut en lui et se prosterna devant lui."
+    ],
+    "de": [
+     "Jesus sah einen Mann, der von Geburt an blind war.",
+     "Er machte einen Brei aus Erde, strich ihn auf die Augen des Mannes und sagte ihm, er solle sich im Teich Schiloach waschen.",
+     "Der Mann wusch sich und kam sehend zurück, und viele befragten ihn und stritten mit ihm.",
+     "Später traf er Jesus wieder, glaubte an ihn und betete ihn an."
+    ],
+    "es": [
+     "Jesús vio a un hombre que era ciego de nacimiento.",
+     "Hizo barro, se lo puso en los ojos y le dijo que se lavara en el estanque de Siloé.",
+     "El hombre se lavó y volvió viendo, y muchos lo interrogaron y discutieron con él.",
+     "Más tarde se encontró otra vez con Jesús, creyó en él y lo adoró."
+    ],
+    "pt": [
+     "Jesus viu um homem que era cego de nascença.",
+     "Fez lama, passou-a nos olhos do homem e mandou que ele se lavasse no tanque de Siloé.",
+     "O homem se lavou e voltou enxergando, e muita gente o interrogou e discutiu com ele.",
+     "Mais tarde encontrou Jesus de novo, creu nele e o adorou."
+    ]
+   },
+   "question": {
+    "en": "What has Jesus helped you see that you could not see before?",
+    "uk": "Що таке, раніше для вас невидиме, відкрив вам Ісус?",
+    "pl": "Co dzięki Jezusowi zaczęło być dla ciebie widoczne, choć wcześniej było ukryte?",
+    "ru": "Что Иисус помог вам увидеть такого, чего раньше вы не видели?",
+    "fr": "Qu’est-ce que Jésus vous a aidé à voir, que vous ne voyiez pas auparavant ?",
+    "de": "Was hat Jesus dir zu sehen geholfen, was du früher nicht sehen konntest?",
+    "es": "¿Qué te ha ayudado Jesús a ver que antes no veías?",
+    "pt": "O que Jesus ajudou você a enxergar que antes você não via?"
+   }
+  },
+  {
+   "id": "lazarus",
+   "number": 30,
+   "ref": "JHN 11:25",
+   "chapter": "JHN 11",
+   "title": {
+    "en": "Lazarus, come out",
+    "uk": "Лазарю, вийди",
+    "pl": "Łazarzu, wyjdź",
+    "ru": "Лазарь, выходи",
+    "fr": "Lazare, sors !",
+    "de": "Lazarus, komm heraus",
+    "es": "Lázaro, sal fuera",
+    "pt": "Lázaro, venha para fora"
+   },
+   "place": {
+    "en": "Bethany",
+    "uk": "Віфанія",
+    "pl": "Betania",
+    "ru": "Вифания",
+    "fr": "Béthanie",
+    "de": "Betanien",
+    "es": "Betania",
+    "pt": "Betânia"
+   },
+   "lines": {
+    "en": [
+     "Lazarus, the friend of Jesus, fell ill and died in Bethany.",
+     "When Jesus arrived, Lazarus had been in the tomb four days, and Jesus wept.",
+     "He told Martha that he is the resurrection and the life.",
+     "Then he called Lazarus out of the tomb, and the dead man came out alive."
+    ],
+    "uk": [
+     "Лазар, друг Ісуса, захворів і помер у Віфанії.",
+     "Коли прийшов Ісус, Лазар уже чотири дні лежав у гробі, і Ісус заплакав.",
+     "Він сказав Марті, що Він — воскресіння і життя.",
+     "Тоді Він покликав Лазаря з гробу, і померлий вийшов живим."
+    ],
+    "pl": [
+     "Łazarz, przyjaciel Jezusa, zachorował i umarł w Betanii.",
+     "Gdy Jezus przyszedł, Łazarz leżał w grobie już cztery dni, i Jezus zapłakał.",
+     "Powiedział Marcie, że On jest zmartwychwstaniem i życiem.",
+     "Potem wywołał Łazarza z grobu, a zmarły wyszedł żywy."
+    ],
+    "ru": [
+     "Лазарь, друг Иисуса, заболел и умер в Вифании.",
+     "Когда пришёл Иисус, Лазарь уже четыре дня был в гробнице, и Иисус заплакал.",
+     "Он сказал Марфе, что он воскресение и жизнь.",
+     "Потом он позвал Лазаря из гробницы, и умерший вышел живым."
+    ],
+    "fr": [
+     "Lazare, l’ami de Jésus, tomba malade et mourut à Béthanie.",
+     "Quand Jésus arriva, Lazare était au tombeau depuis quatre jours, et Jésus pleura.",
+     "Il dit à Marthe qu’il est la résurrection et la vie.",
+     "Puis il appela Lazare hors du tombeau, et le mort sortit vivant."
+    ],
+    "de": [
+     "Lazarus, der Freund Jesu, wurde krank und starb in Betanien.",
+     "Als Jesus ankam, lag Lazarus schon vier Tage im Grab, und Jesus weinte.",
+     "Er sagte Marta, dass er die Auferstehung und das Leben ist.",
+     "Dann rief er Lazarus aus dem Grab, und der Tote kam lebendig heraus."
+    ],
+    "es": [
+     "Lázaro, el amigo de Jesús, enfermó y murió en Betania.",
+     "Cuando Jesús llegó, Lázaro llevaba cuatro días en el sepulcro, y Jesús lloró.",
+     "Le dijo a Marta que él es la resurrección y la vida.",
+     "Luego llamó a Lázaro para que saliera del sepulcro, y el muerto salió vivo."
+    ],
+    "pt": [
+     "Lázaro, amigo de Jesus, adoeceu e morreu em Betânia.",
+     "Quando Jesus chegou, Lázaro já estava no túmulo havia quatro dias, e Jesus chorou.",
+     "Disse a Marta que ele é a ressurreição e a vida.",
+     "Então chamou Lázaro para fora do túmulo, e o morto saiu vivo."
+    ]
+   },
+   "question": {
+    "en": "What in your life feels like a closed tomb that only Jesus can open?",
+    "uk": "Що у вашому житті схоже на зачинений гріб, який може відчинити лише Ісус?",
+    "pl": "Co w twoim życiu jest jak zamknięty grób, który może otworzyć tylko Jezus?",
+    "ru": "Что в вашей жизни похоже на закрытую гробницу, которую может открыть только Иисус?",
+    "fr": "Qu’est-ce qui, dans votre vie, ressemble à un tombeau fermé que Jésus seul peut ouvrir ?",
+    "de": "Was in deinem Leben fühlt sich wie ein verschlossenes Grab an, das nur Jesus öffnen kann?",
+    "es": "¿Qué hay en tu vida que se siente como un sepulcro cerrado que solo Jesús puede abrir?",
+    "pt": "O que na sua vida parece um túmulo fechado que só Jesus pode abrir?"
+   }
+  },
+  {
+   "id": "zacchaeus",
+   "number": 31,
+   "ref": "LUK 19:10",
+   "chapter": "LUK 19",
+   "title": {
+    "en": "Zacchaeus in the tree",
+    "uk": "Закхей на дереві",
+    "pl": "Zacheusz na drzewie",
+    "ru": "Закхей на дереве",
+    "fr": "Zachée dans l’arbre",
+    "de": "Zachäus auf dem Baum",
+    "es": "Zaqueo en el árbol",
+    "pt": "Zaqueu na árvore"
+   },
+   "place": {
+    "en": "Jericho",
+    "uk": "Єрихон",
+    "pl": "Jerycho",
+    "ru": "Иерихон",
+    "fr": "Jéricho",
+    "de": "Jericho",
+    "es": "Jericó",
+    "pt": "Jericó"
+   },
+   "lines": {
+    "en": [
+     "Zacchaeus, a rich chief tax collector in Jericho, wanted to see who Jesus was.",
+     "He was small, so he ran ahead and climbed a sycamore tree.",
+     "Jesus stopped, called him by name and said he would stay at his house that day.",
+     "Zacchaeus gave half of his goods to the poor and promised to repay four times anyone he had cheated."
+    ],
+    "uk": [
+     "Закхей, багатий начальник митників у Єрихоні, хотів побачити, хто такий Ісус.",
+     "Він був малого зросту, тож побіг уперед і виліз на смоківницю.",
+     "Ісус зупинився, покликав його на ім’я й сказав, що сьогодні буде в його домі.",
+     "Закхей віддав половину свого майна вбогим і пообіцяв учетверо повернути тим, кого обманув."
+    ],
+    "pl": [
+     "Zacheusz, bogaty zwierzchnik celników w Jerychu, chciał zobaczyć, kim jest Jezus.",
+     "Był niskiego wzrostu, więc pobiegł naprzód i wspiął się na sykomorę.",
+     "Jezus zatrzymał się, zawołał go po imieniu i powiedział, że dziś zatrzyma się w jego domu.",
+     "Zacheusz oddał połowę swego majątku ubogim i obiecał oddać poczwórnie każdemu, kogo oszukał."
+    ],
+    "ru": [
+     "Закхей, богатый начальник мытарей в Иерихоне, хотел увидеть, кто такой Иисус.",
+     "Он был мал ростом, поэтому забежал вперёд и влез на смоковницу.",
+     "Иисус остановился, назвал его по имени и сказал, что сегодня будет в его доме.",
+     "Закхей отдал бедным половину имения и пообещал вернуть вчетверо тем, кого обидел."
+    ],
+    "fr": [
+     "Zachée, un riche chef des collecteurs d’impôts de Jéricho, voulait voir qui était Jésus.",
+     "Il était petit ; alors il courut en avant et monta dans un sycomore.",
+     "Jésus s’arrêta, l’appela par son nom et dit qu’il resterait chez lui ce jour-là.",
+     "Zachée donna la moitié de ses biens aux pauvres et promit de rendre le quadruple à ceux qu’il avait lésés."
+    ],
+    "de": [
+     "Zachäus, ein reicher Oberzöllner in Jericho, wollte sehen, wer Jesus war.",
+     "Er war klein, also lief er voraus und stieg auf einen Maulbeerfeigenbaum.",
+     "Jesus blieb stehen, rief ihn beim Namen und sagte, er wolle heute in seinem Haus bleiben.",
+     "Zachäus gab die Hälfte seines Besitzes den Armen und versprach, jedem, den er betrogen hatte, das Vierfache zu erstatten."
+    ],
+    "es": [
+     "Zaqueo, un rico jefe de publicanos de Jericó, quería ver quién era Jesús.",
+     "Era bajo de estatura, así que corrió adelante y se subió a un sicómoro.",
+     "Jesús se detuvo, lo llamó por su nombre y dijo que se quedaría en su casa ese día.",
+     "Zaqueo dio la mitad de sus bienes a los pobres y prometió devolver cuatro veces a quien hubiera defraudado."
+    ],
+    "pt": [
+     "Zaqueu, rico chefe dos cobradores de impostos em Jericó, queria ver quem era Jesus.",
+     "Como era baixo, correu na frente e subiu num sicômoro.",
+     "Jesus parou, chamou-o pelo nome e disse que ficaria na casa dele naquele dia.",
+     "Zaqueu deu metade dos seus bens aos pobres e prometeu devolver quatro vezes mais a quem tivesse enganado."
+    ]
+   },
+   "question": {
+    "en": "Jesus called Zacchaeus by name. Can you hear him calling yours?",
+    "uk": "Ісус покликав Закхея на ім’я. Чи чуєте ви, як Він кличе ваше?",
+    "pl": "Jezus zawołał Zacheusza po imieniu. Czy słyszysz, jak woła twoje?",
+    "ru": "Иисус назвал Закхея по имени. Слышите ли вы, как он зовёт вас?",
+    "fr": "Jésus a appelé Zachée par son nom. Entendez-vous qu’il appelle le vôtre ?",
+    "de": "Jesus rief Zachäus beim Namen. Hörst du ihn auch deinen Namen rufen?",
+    "es": "Jesús llamó a Zaqueo por su nombre. ¿Puedes oírlo llamar el tuyo?",
+    "pt": "Jesus chamou Zaqueu pelo nome. Você consegue ouvi-lo chamando o seu?"
+   }
+  },
+  {
+   "id": "entry",
+   "number": 32,
+   "ref": "MAT 21:9",
+   "chapter": "MAT 21",
+   "title": {
+    "en": "Hosanna!",
+    "uk": "Осанна!",
+    "pl": "Hosanna!",
+    "ru": "Осанна!",
+    "fr": "Hosanna !",
+    "de": "Hosanna!",
+    "es": "¡Hosanna!",
+    "pt": "Hosana!"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Jesus came to Jerusalem riding on a donkey, as the prophet had foretold.",
+     "Crowds spread their cloaks and branches on the road before him.",
+     "They cried out hosanna to the Son of David, blessed is he who comes in the name of the Lord.",
+     "The whole city was stirred and asked: who is this?"
+    ],
+    "uk": [
+     "Ісус в’їхав до Єрусалима на ослі, як провістив пророк.",
+     "Люди стелили перед Ним на дорозі свій одяг і гілки.",
+     "Вони вигукували «осанна» Синові Давида: благословенний, хто йде в ім’я Господнє.",
+     "Усе місто сколихнулося й питало: «Хто це?»"
+    ],
+    "pl": [
+     "Jezus przybył do Jerozolimy na osiołku, jak zapowiedział prorok.",
+     "Tłumy rozściełały przed Nim na drodze swoje płaszcze i gałęzie.",
+     "Wołały: „Hosanna Synowi Dawida, błogosławiony, który przychodzi w imię Pańskie”.",
+     "Całe miasto się poruszyło i pytało: „Któż to jest?”"
+    ],
+    "ru": [
+     "Иисус въехал в Иерусалим на осле, как предсказывал пророк.",
+     "Толпы стелили перед ним на дороге свои одежды и ветви.",
+     "Они кричали «осанна» Сыну Давидову: благословен грядущий во имя Господне.",
+     "Весь город пришёл в волнение и спрашивал: кто это?"
+    ],
+    "fr": [
+     "Jésus arriva à Jérusalem monté sur un âne, comme le prophète l’avait annoncé.",
+     "Les foules étendaient leurs manteaux et des branches sur la route devant lui.",
+     "Elles criaient hosanna au Fils de David, béni soit celui qui vient au nom du Seigneur.",
+     "Toute la ville fut en émoi et demandait : qui est-ce ?"
+    ],
+    "de": [
+     "Jesus zog auf einem Esel in Jerusalem ein, wie der Prophet es vorausgesagt hatte.",
+     "Die Menschen breiteten ihre Mäntel und Zweige vor ihm auf der Straße aus.",
+     "Sie riefen Hosanna dem Sohn Davids, gepriesen sei, der im Namen des Herrn kommt.",
+     "Die ganze Stadt geriet in Aufregung und fragte: Wer ist das?"
+    ],
+    "es": [
+     "Jesús llegó a Jerusalén montado en un burrito, como el profeta había anunciado.",
+     "La gente tendía sus mantos y ramas en el camino delante de él.",
+     "Gritaban hosanna al Hijo de David: bendito el que viene en el nombre del Señor.",
+     "Toda la ciudad se conmovió y preguntaba: ¿quién es este?"
+    ],
+    "pt": [
+     "Jesus entrou em Jerusalém montado num jumento, como o profeta havia anunciado.",
+     "A multidão estendia seus mantos e ramos pelo caminho diante dele.",
+     "Gritavam hosana ao Filho de Davi: bendito o que vem em nome do Senhor.",
+     "A cidade inteira se agitou e perguntava: quem é este?"
+    ]
+   },
+   "question": {
+    "en": "How would you welcome Jesus into your day?",
+    "uk": "Як ви можете прийняти Ісуса у свій сьогоднішній день?",
+    "pl": "Jak chcesz powitać Jezusa w swoim dniu?",
+    "ru": "Как вы можете встретить Иисуса в своём дне?",
+    "fr": "Comment accueilleriez-vous Jésus dans votre journée ?",
+    "de": "Wie würdest du Jesus in deinem Tag willkommen heißen?",
+    "es": "¿Cómo recibirías a Jesús en tu día?",
+    "pt": "Como você receberia Jesus no seu dia?"
+   }
+  },
+  {
+   "id": "foot-washing",
+   "number": 33,
+   "ref": "JHN 13:34",
+   "chapter": "JHN 13",
+   "title": {
+    "en": "He washed their feet",
+    "uk": "Він омив їм ноги",
+    "pl": "Umył im nogi",
+    "ru": "Он омыл им ноги",
+    "fr": "Il leur lava les pieds",
+    "de": "Er wusch ihnen die Füße",
+    "es": "Les lavó los pies",
+    "pt": "Ele lavou os pés deles"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Before the Passover, knowing that his hour had come, Jesus loved his own to the end.",
+     "During supper he took a towel and washed his disciples’ feet.",
+     "Peter protested, but Jesus said that unless he washed him, Peter would have no part with him.",
+     "Then he gave them a new commandment: love one another as he has loved them."
+    ],
+    "uk": [
+     "Перед Пасхою, знаючи, що настала Його година, Ісус полюбив Своїх до кінця.",
+     "Під час вечері Він узяв рушник і омив ноги Своїм учням.",
+     "Петро противився, але Ісус сказав, що, якщо Він не омиє його, Петро не матиме з Ним частки.",
+     "Потім Він дав їм нову заповідь: любити одне одного так, як Він полюбив їх."
+    ],
+    "pl": [
+     "Przed Paschą, wiedząc, że nadeszła Jego godzina, Jezus umiłował swoich do końca.",
+     "Podczas wieczerzy wziął ręcznik i umył uczniom nogi.",
+     "Piotr się sprzeciwił, ale Jezus powiedział, że jeśli go nie umyje, Piotr nie będzie miał z Nim udziału.",
+     "Potem dał im nowe przykazanie: żeby się wzajemnie miłowali, tak jak On ich umiłował."
+    ],
+    "ru": [
+     "Перед Пасхой, зная, что пришёл его час, Иисус до конца возлюбил своих.",
+     "Во время вечери он взял полотенце и омыл ученикам ноги.",
+     "Пётр возражал, но Иисус сказал, что если не омоет его, то у Петра не будет части с ним.",
+     "Потом он дал им новую заповедь: любите друг друга, как он возлюбил их."
+    ],
+    "fr": [
+     "Avant la Pâque, sachant que son heure était venue, Jésus aima les siens jusqu’au bout.",
+     "Pendant le repas, il prit un linge et lava les pieds de ses disciples.",
+     "Pierre protesta, mais Jésus dit que s’il ne le lavait pas, Pierre n’aurait pas de part avec lui.",
+     "Puis il leur donna un commandement nouveau : s’aimer les uns les autres comme il les a aimés."
+    ],
+    "de": [
+     "Vor dem Passafest liebte Jesus, im Wissen, dass seine Stunde gekommen war, die Seinen bis zum Ende.",
+     "Beim Abendessen nahm er ein Tuch und wusch seinen Jüngern die Füße.",
+     "Petrus wehrte sich, aber Jesus sagte, wenn er ihn nicht wasche, habe Petrus keinen Anteil an ihm.",
+     "Dann gab er ihnen ein neues Gebot: Liebt einander, wie er sie geliebt hat."
+    ],
+    "es": [
+     "Antes de la Pascua, sabiendo que había llegado su hora, Jesús amó a los suyos hasta el extremo.",
+     "Durante la cena tomó una toalla y lavó los pies de sus discípulos.",
+     "Pedro protestó, pero Jesús le dijo que, si no lo lavaba, Pedro no tendría parte con él.",
+     "Luego les dio un mandamiento nuevo: que se amen unos a otros como él los ha amado."
+    ],
+    "pt": [
+     "Antes da Páscoa, sabendo que sua hora havia chegado, Jesus amou os seus até o fim.",
+     "Durante a ceia, pegou uma toalha e lavou os pés dos discípulos.",
+     "Pedro protestou, mas Jesus disse que, se não o lavasse, Pedro não teria parte com ele.",
+     "Depois lhes deu um novo mandamento: que amassem uns aos outros como ele os amou."
+    ]
+   },
+   "question": {
+    "en": "Whose feet could you wash this week, in a small act of love?",
+    "uk": "Кому цього тижня ви можете послужити маленьким вчинком любові, наче омити ноги?",
+    "pl": "Czyje nogi mógłbyś umyć w tym tygodniu, drobnym uczynkiem miłości?",
+    "ru": "Кому вы можете послужить на этой неделе маленьким делом любви?",
+    "fr": "À qui pourriez-vous laver les pieds cette semaine, par un petit geste d’amour ?",
+    "de": "Wem könntest du diese Woche die Füße waschen, mit einer kleinen Tat der Liebe?",
+    "es": "¿A quién podrías «lavarle los pies» esta semana, con un pequeño gesto de amor?",
+    "pt": "Os pés de quem você poderia lavar esta semana, num pequeno gesto de amor?"
+   }
+  },
+  {
+   "id": "last-supper",
+   "number": 34,
+   "ref": "LUK 22:19",
+   "chapter": "LUK 22",
+   "title": {
+    "en": "The Last Supper",
+    "uk": "Тайна вечеря",
+    "pl": "Ostatnia Wieczerza",
+    "ru": "Тайная вечеря",
+    "fr": "La dernière Cène",
+    "de": "Das letzte Abendmahl",
+    "es": "La última cena",
+    "pt": "A Última Ceia"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Jesus longed to eat this Passover with his disciples before he suffered.",
+     "He took bread, gave thanks, broke it and gave it to them: his body, given for them.",
+     "Then he gave them the cup: the new covenant in his blood, poured out for them.",
+     "He told them to do this in remembrance of him."
+    ],
+    "uk": [
+     "Ісус дуже бажав з’їсти цю Пасху зі Своїми учнями, перш ніж постраждати.",
+     "Він узяв хліб, подякував, переломив і дав їм: це Його тіло, віддане за них.",
+     "Потім дав їм чашу: новий заповіт у Його крові, що проливається за них.",
+     "Він наказав їм робити це на Його спомин."
+    ],
+    "pl": [
+     "Jezus gorąco pragnął spożyć tę Paschę z uczniami, zanim będzie cierpiał.",
+     "Wziął chleb, dał dzięki, połamał go i podał im: to Jego ciało, wydane za nich.",
+     "Potem podał im kielich: nowe przymierze w Jego krwi, wylanej za nich.",
+     "Powiedział im, żeby to czynili na Jego pamiątkę."
+    ],
+    "ru": [
+     "Иисус очень желал съесть эту пасху с учениками, прежде чем пострадает.",
+     "Он взял хлеб, возблагодарил, преломил и подал им: это его тело, за них отдаваемое.",
+     "Потом подал им чашу: новый завет в его крови, за них изливаемой.",
+     "Он велел им делать это в память о нём."
+    ],
+    "fr": [
+     "Jésus avait grand désir de manger cette Pâque avec ses disciples avant de souffrir.",
+     "Il prit du pain, rendit grâce, le rompit et le leur donna : son corps, donné pour eux.",
+     "Puis il leur donna la coupe : la nouvelle alliance dans son sang, versé pour eux.",
+     "Il leur dit de faire cela en mémoire de lui."
+    ],
+    "de": [
+     "Jesus sehnte sich danach, dieses Passamahl mit seinen Jüngern zu essen, bevor er leiden würde.",
+     "Er nahm Brot, dankte, brach es und gab es ihnen: seinen Leib, für sie gegeben.",
+     "Dann gab er ihnen den Kelch: der neue Bund in seinem Blut, für sie vergossen.",
+     "Er sagte ihnen, sie sollten dies zu seinem Gedächtnis tun."
+    ],
+    "es": [
+     "Jesús deseaba comer esta Pascua con sus discípulos antes de padecer.",
+     "Tomó pan, dio gracias, lo partió y se lo dio: su cuerpo, entregado por ellos.",
+     "Luego les dio la copa: la nueva alianza en su sangre, derramada por ellos.",
+     "Les dijo que hicieran esto en memoria suya."
+    ],
+    "pt": [
+     "Jesus desejava muito comer esta Páscoa com seus discípulos antes de sofrer.",
+     "Tomou o pão, deu graças, partiu-o e o deu a eles: seu corpo, entregue por eles.",
+     "Depois lhes deu o cálice: a nova aliança em seu sangue, derramado por eles.",
+     "Disse-lhes que fizessem isto em memória dele."
+    ]
+   },
+   "question": {
+    "en": "What does it mean to you that Jesus gave himself for you?",
+    "uk": "Що для вас означає те, що Ісус віддав Себе за вас?",
+    "pl": "Co dla ciebie znaczy, że Jezus oddał za ciebie samego siebie?",
+    "ru": "Что для вас значит, что Иисус отдал себя за вас?",
+    "fr": "Que représente pour vous le fait que Jésus se soit donné pour vous ?",
+    "de": "Was bedeutet es dir, dass Jesus sich für dich hingegeben hat?",
+    "es": "¿Qué significa para ti que Jesús se entregó por ti?",
+    "pt": "O que significa para você que Jesus se entregou por você?"
+   }
+  },
+  {
+   "id": "gethsemane",
+   "number": 35,
+   "ref": "LUK 22:42",
+   "chapter": "LUK 22",
+   "title": {
+    "en": "Prayer in the garden",
+    "uk": "Молитва в саду",
+    "pl": "Modlitwa w ogrodzie",
+    "ru": "Молитва в саду",
+    "fr": "La prière au jardin",
+    "de": "Gebet im Garten",
+    "es": "Oración en el huerto",
+    "pt": "Oração no jardim"
+   },
+   "place": {
+    "en": "Gethsemane",
+    "uk": "Гетсиманія",
+    "pl": "Getsemani",
+    "ru": "Гефсимания",
+    "fr": "Gethsémani",
+    "de": "Gethsemane",
+    "es": "Getsemaní",
+    "pt": "Getsêmani"
+   },
+   "lines": {
+    "en": [
+     "After supper, Jesus went with his disciples to the Mount of Olives to pray.",
+     "In anguish he prayed that the cup might pass from him, yet not his will but the Father’s be done.",
+     "Three times he came back and found his disciples sleeping.",
+     "Then Judas came with a crowd, and Jesus was arrested."
+    ],
+    "uk": [
+     "Після вечері Ісус із учнями вийшов на Оливну гору помолитися.",
+     "У тузі Він молився, щоб ця чаша минула Його, але нехай буде не Його воля, а Отця.",
+     "Тричі Він повертався й заставав учнів сплячими.",
+     "Тоді прийшов Юда з натовпом, і Ісуса схопили."
+    ],
+    "pl": [
+     "Po wieczerzy Jezus poszedł z uczniami na Górę Oliwną, aby się modlić.",
+     "W udręce modlił się, by ten kielich od Niego odszedł, lecz niech się stanie nie Jego wola, ale Ojca.",
+     "Trzy razy wracał i zastawał uczniów śpiących.",
+     "Potem przyszedł Judasz z tłumem i Jezus został pojmany."
+    ],
+    "ru": [
+     "После вечери Иисус пошёл с учениками на Елеонскую гору помолиться.",
+     "В тоске он молился, чтобы чаша миновала его, но да будет не его воля, а Отцова.",
+     "Трижды он возвращался и находил учеников спящими.",
+     "Тогда пришёл Иуда с толпой, и Иисуса схватили."
+    ],
+    "fr": [
+     "Après le repas, Jésus alla avec ses disciples au mont des Oliviers pour prier.",
+     "Dans l’angoisse, il pria pour que cette coupe s’éloigne de lui, mais que soit faite non sa volonté, mais celle du Père.",
+     "Trois fois il revint et trouva ses disciples endormis.",
+     "Alors Judas arriva avec une foule, et Jésus fut arrêté."
+    ],
+    "de": [
+     "Nach dem Mahl ging Jesus mit seinen Jüngern zum Ölberg, um zu beten.",
+     "In Angst betete er, der Kelch möge an ihm vorübergehen, doch nicht sein Wille geschehe, sondern der des Vaters.",
+     "Dreimal kam er zurück und fand seine Jünger schlafend.",
+     "Dann kam Judas mit einer Schar, und Jesus wurde festgenommen."
+    ],
+    "es": [
+     "Después de la cena, Jesús fue con sus discípulos al monte de los Olivos a orar.",
+     "Con angustia pidió que pasara de él esa copa, pero que se hiciera no su voluntad, sino la del Padre.",
+     "Tres veces volvió y encontró dormidos a sus discípulos.",
+     "Entonces llegó Judas con una multitud, y Jesús fue arrestado."
+    ],
+    "pt": [
+     "Depois da ceia, Jesus foi com seus discípulos ao monte das Oliveiras para orar.",
+     "Em angústia, pediu que o cálice passasse dele, mas que se fizesse não a sua vontade, e sim a do Pai.",
+     "Três vezes voltou e encontrou os discípulos dormindo.",
+     "Então chegou Judas com uma multidão, e Jesus foi preso."
+    ]
+   },
+   "question": {
+    "en": "Is there something you need to give over to God’s will?",
+    "uk": "Чи є щось, що вам потрібно віддати Божій волі?",
+    "pl": "Czy jest coś, co chcesz oddać woli Bożej?",
+    "ru": "Есть ли что-то, что вам нужно доверить воле Божьей?",
+    "fr": "Y a-t-il quelque chose que vous avez besoin de remettre à la volonté de Dieu ?",
+    "de": "Gibt es etwas, das du Gottes Willen überlassen möchtest?",
+    "es": "¿Hay algo que necesitas entregar a la voluntad de Dios?",
+    "pt": "Há algo que você precisa entregar à vontade de Deus?"
+   }
+  },
+  {
+   "id": "peter-denial",
+   "number": 36,
+   "ref": "LUK 22:61",
+   "chapter": "LUK 22",
+   "title": {
+    "en": "Peter weeps",
+    "uk": "Петро плаче",
+    "pl": "Piotr płacze",
+    "ru": "Пётр плачет",
+    "fr": "Pierre pleure",
+    "de": "Petrus weint",
+    "es": "Pedro llora",
+    "pt": "Pedro chora"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Peter followed at a distance into the courtyard of the high priest.",
+     "Three times people asked if he was with Jesus, and three times he denied knowing him.",
+     "The rooster crowed, the Lord turned and looked at Peter, and Peter remembered his words.",
+     "He went out and wept bitterly. After the Resurrection, the Lord would restore him."
+    ],
+    "uk": [
+     "Петро йшов слідом здалеку й зайшов у двір первосвященика.",
+     "Тричі його питали, чи він був з Ісусом, і тричі він відрікався, що знає Його.",
+     "Заспівав півень, Господь обернувся й глянув на Петра, і Петро згадав Його слова.",
+     "Він вийшов і гірко заплакав. Після Воскресіння Господь відновить його."
+    ],
+    "pl": [
+     "Piotr szedł z daleka za Jezusem na dziedziniec arcykapłana.",
+     "Trzy razy pytano go, czy jest z Jezusem, i trzy razy zaparł się, że Go zna.",
+     "Zapiał kogut, Pan spojrzał na Piotra, a Piotr przypomniał sobie Jego słowa.",
+     "Wyszedł i gorzko zapłakał. Po Zmartwychwstaniu Pan miał go przywrócić."
+    ],
+    "ru": [
+     "Пётр издали пошёл за Иисусом во двор дома первосвященника.",
+     "Трижды его спросили, не с Иисусом ли он, и трижды он отрёкся, что знает его.",
+     "Пропел петух, Господь обернулся и взглянул на Петра, и Пётр вспомнил его слова.",
+     "Он вышел и горько заплакал. После Воскресения Господь вернёт ему своё доверие."
+    ],
+    "fr": [
+     "Pierre suivit de loin jusque dans la cour du grand prêtre.",
+     "Trois fois on lui demanda s’il était avec Jésus, et trois fois il dit ne pas le connaître.",
+     "Le coq chanta, le Seigneur se retourna et regarda Pierre, et Pierre se souvint de ses paroles.",
+     "Il sortit et pleura amèrement. Après la Résurrection, le Seigneur le relèverait."
+    ],
+    "de": [
+     "Petrus folgte in einigem Abstand bis in den Hof des Hohenpriesters.",
+     "Dreimal fragte man ihn, ob er zu Jesus gehöre, und dreimal sagte er, er kenne ihn nicht.",
+     "Der Hahn krähte, der Herr wandte sich um und sah Petrus an, und Petrus erinnerte sich an seine Worte.",
+     "Er ging hinaus und weinte bitterlich. Nach der Auferstehung würde der Herr ihn wieder aufrichten."
+    ],
+    "es": [
+     "Pedro siguió de lejos hasta el patio del sumo sacerdote.",
+     "Tres veces le preguntaron si estaba con Jesús, y tres veces negó conocerlo.",
+     "El gallo cantó, el Señor se volvió y miró a Pedro, y Pedro recordó sus palabras.",
+     "Salió y lloró amargamente. Después de la Resurrección, el Señor lo restauraría."
+    ],
+    "pt": [
+     "Pedro seguiu de longe até o pátio do sumo sacerdote.",
+     "Três vezes lhe perguntaram se estava com Jesus, e três vezes ele negou conhecê-lo.",
+     "O galo cantou, o Senhor se voltou e olhou para Pedro, e Pedro se lembrou das palavras dele.",
+     "Saiu e chorou amargamente. Depois da Ressurreição, o Senhor o restauraria."
+    ]
+   },
+   "question": {
+    "en": "After a fall, what helps you turn back to Jesus?",
+    "uk": "Що допомагає вам повернутися до Ісуса після падіння?",
+    "pl": "Co pomaga ci wrócić do Jezusa po upadku?",
+    "ru": "Что помогает вам вернуться к Иисусу после падения?",
+    "fr": "Après une chute, qu’est-ce qui vous aide à revenir vers Jésus ?",
+    "de": "Was hilft dir, nach einem Fall zu Jesus umzukehren?",
+    "es": "Después de una caída, ¿qué te ayuda a volver a Jesús?",
+    "pt": "Depois de uma queda, o que ajuda você a voltar para Jesus?"
+   }
+  },
+  {
+   "id": "cross",
+   "number": 37,
+   "ref": "LUK 23:43",
+   "chapter": "LUK 23",
+   "title": {
+    "en": "The Cross",
+    "uk": "Хрест",
+    "pl": "Krzyż",
+    "ru": "Крест",
+    "fr": "La Croix",
+    "de": "Das Kreuz",
+    "es": "La Cruz",
+    "pt": "A Cruz"
+   },
+   "place": {
+    "en": "Golgotha",
+    "uk": "Голгофа",
+    "pl": "Golgota",
+    "ru": "Голгофа",
+    "fr": "Golgotha",
+    "de": "Golgatha",
+    "es": "Gólgota",
+    "pt": "Gólgota"
+   },
+   "lines": {
+    "en": [
+     "Jesus was condemned, mocked and led out to the place called the Skull, Golgotha.",
+     "There they crucified him between two criminals, and he prayed for those who crucified him.",
+     "One of the criminals asked Jesus to remember him, and Jesus promised him Paradise that day.",
+     "Jesus cried out and gave up his spirit, and the centurion said that truly this was the Son of God."
+    ],
+    "uk": [
+     "Ісуса засудили, познущалися з Нього й вивели на місце, що зветься Череп, — Голгофа.",
+     "Там розіп’яли Його між двома злочинцями, і Він молився за тих, хто Його розпинав.",
+     "Один зі злочинців попросив Ісуса згадати про нього, і Ісус пообіцяв йому Рай того ж дня.",
+     "Ісус голосно скрикнув і віддав дух, а сотник сказав, що Він справді був Сином Божим."
+    ],
+    "pl": [
+     "Jezus został skazany, wyszydzony i wyprowadzony na miejsce zwane Czaszką, Golgotę.",
+     "Tam ukrzyżowano Go między dwoma złoczyńcami, a On modlił się za tych, którzy Go ukrzyżowali.",
+     "Jeden ze złoczyńców poprosił Jezusa, by o nim pamiętał, a Jezus obiecał mu raj jeszcze tego dnia.",
+     "Jezus zawołał i oddał ducha, a setnik powiedział, że ten człowiek naprawdę był Synem Bożym."
+    ],
+    "ru": [
+     "Иисуса осудили, поругали и вывели на место, называемое Лобное, Голгофа.",
+     "Там его распяли между двумя злодеями, и он молился за тех, кто его распинал.",
+     "Один из злодеев попросил Иисуса вспомнить о нём, и Иисус обещал ему рай в тот же день.",
+     "Иисус возгласил громко и предал дух, а сотник сказал, что воистину он был Сын Божий."
+    ],
+    "fr": [
+     "Jésus fut condamné, tourné en dérision et conduit au lieu appelé le Crâne, Golgotha.",
+     "Là, on le crucifia entre deux malfaiteurs, et il pria pour ceux qui le crucifiaient.",
+     "L’un des malfaiteurs demanda à Jésus de se souvenir de lui, et Jésus lui promit le Paradis le jour même.",
+     "Jésus poussa un grand cri et rendit l’esprit, et le centurion dit que cet homme était vraiment le Fils de Dieu."
+    ],
+    "de": [
+     "Jesus wurde verurteilt, verspottet und an den Ort geführt, der Schädelstätte heißt, Golgatha.",
+     "Dort kreuzigten sie ihn zwischen zwei Verbrechern, und er betete für die, die ihn kreuzigten.",
+     "Einer der Verbrecher bat Jesus, an ihn zu denken, und Jesus versprach ihm das Paradies noch am selben Tag.",
+     "Jesus rief laut und gab seinen Geist auf, und der Hauptmann sagte, dieser sei wahrhaftig Gottes Sohn gewesen."
+    ],
+    "es": [
+     "Jesús fue condenado, burlado y llevado al lugar llamado de la Calavera, el Gólgota.",
+     "Allí lo crucificaron entre dos criminales, y él oró por quienes lo crucificaban.",
+     "Uno de los criminales le pidió a Jesús que se acordara de él, y Jesús le prometió el Paraíso ese mismo día.",
+     "Jesús clamó y entregó su espíritu, y el centurión dijo que verdaderamente este era el Hijo de Dios."
+    ],
+    "pt": [
+     "Jesus foi condenado, zombaram dele e o levaram ao lugar chamado Caveira, o Gólgota.",
+     "Ali o crucificaram entre dois criminosos, e ele orou por aqueles que o crucificavam.",
+     "Um dos criminosos pediu que Jesus se lembrasse dele, e Jesus lhe prometeu o Paraíso naquele mesmo dia.",
+     "Jesus deu um grande grito e entregou o espírito, e o centurião disse que verdadeiramente este era o Filho de Deus."
+    ]
+   },
+   "question": {
+    "en": "What does the Cross tell you about how much you are loved?",
+    "uk": "Що Хрест говорить вам про те, як сильно Бог вас любить?",
+    "pl": "Co Krzyż mówi ci o tym, jak wielka jest miłość do ciebie?",
+    "ru": "Что Крест говорит вам о том, как сильно Бог вас любит?",
+    "fr": "Que vous dit la Croix de l’amour que Dieu a pour vous ?",
+    "de": "Was sagt dir das Kreuz darüber, wie sehr du geliebt bist?",
+    "es": "¿Qué te dice la Cruz sobre cuánto te ama Dios?",
+    "pt": "O que a Cruz diz a você sobre o quanto Deus te ama?"
+   }
+  },
+  {
+   "id": "resurrection",
+   "number": 38,
+   "ref": "MAT 28:6",
+   "chapter": "MAT 28",
+   "title": {
+    "en": "He is risen",
+    "uk": "Він воскрес",
+    "pl": "Zmartwychwstał",
+    "ru": "Он воскрес",
+    "fr": "Il est ressuscité",
+    "de": "Er ist auferstanden",
+    "es": "Ha resucitado",
+    "pt": "Ele ressuscitou"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "Early on the first day of the week, the women came to the tomb.",
+     "The stone had been rolled away, and an angel told them not to be afraid.",
+     "He told them that Jesus was not there, for he had risen, as he said.",
+     "On the way, Jesus himself met them, and they took hold of his feet and worshipped him."
+    ],
+    "uk": [
+     "Рано-вранці першого дня тижня жінки прийшли до гробу.",
+     "Камінь було відвалено, і ангел сказав їм не боятися.",
+     "Він сказав, що Ісуса тут немає, бо Він воскрес, як і казав.",
+     "Дорогою Сам Ісус зустрів їх, і вони схопилися за Його ноги й поклонилися Йому."
+    ],
+    "pl": [
+     "Wczesnym rankiem pierwszego dnia tygodnia kobiety przyszły do grobu.",
+     "Kamień był odsunięty, a anioł powiedział im, żeby się nie bały.",
+     "Powiedział, że Jezusa tu nie ma, bo zmartwychwstał, jak zapowiedział.",
+     "W drodze sam Jezus je spotkał, a one objęły Jego stopy i oddały Mu pokłon."
+    ],
+    "ru": [
+     "Рано утром в первый день недели женщины пришли к гробнице.",
+     "Камень был отвален, и ангел сказал им не бояться.",
+     "Он сказал им, что Иисуса здесь нет: он воскрес, как и говорил.",
+     "По дороге им встретился сам Иисус, и они ухватились за его ноги и поклонились ему."
+    ],
+    "fr": [
+     "Tôt le premier jour de la semaine, les femmes vinrent au tombeau.",
+     "La pierre avait été roulée, et un ange leur dit de ne pas avoir peur.",
+     "Il leur dit que Jésus n’était pas là, car il était ressuscité, comme il l’avait dit.",
+     "En chemin, Jésus lui-même vint à leur rencontre, et elles saisirent ses pieds et se prosternèrent devant lui."
+    ],
+    "de": [
+     "Früh am ersten Tag der Woche kamen die Frauen zum Grab.",
+     "Der Stein war weggerollt, und ein Engel sagte ihnen, sie sollten keine Angst haben.",
+     "Er sagte ihnen, Jesus sei nicht hier, denn er sei auferstanden, wie er gesagt hatte.",
+     "Unterwegs begegnete ihnen Jesus selbst, und sie umfassten seine Füße und beteten ihn an."
+    ],
+    "es": [
+     "Muy temprano, el primer día de la semana, las mujeres fueron al sepulcro.",
+     "La piedra había sido removida, y un ángel les dijo que no tuvieran miedo.",
+     "Les dijo que Jesús no estaba allí, porque había resucitado, como él dijo.",
+     "En el camino, el mismo Jesús les salió al encuentro, y ellas se abrazaron a sus pies y lo adoraron."
+    ],
+    "pt": [
+     "De madrugada, no primeiro dia da semana, as mulheres foram ao túmulo.",
+     "A pedra havia sido removida, e um anjo lhes disse que não tivessem medo.",
+     "Disse-lhes que Jesus não estava ali, pois havia ressuscitado, como ele tinha dito.",
+     "No caminho, o próprio Jesus foi ao encontro delas, e elas se agarraram aos pés dele e o adoraram."
+    ]
+   },
+   "question": {
+    "en": "How does the Resurrection change the way you see today?",
+    "uk": "Як Воскресіння змінює те, як ви бачите цей день?",
+    "pl": "Jak Zmartwychwstanie zmienia twoje spojrzenie na dzisiejszy dzień?",
+    "ru": "Как Воскресение меняет то, как вы видите сегодняшний день?",
+    "fr": "En quoi la Résurrection change-t-elle votre regard sur cette journée ?",
+    "de": "Wie verändert die Auferstehung deinen Blick auf den heutigen Tag?",
+    "es": "¿Cómo cambia la Resurrección la manera en que ves el día de hoy?",
+    "pt": "Como a Ressurreição muda a maneira como você enxerga o dia de hoje?"
+   }
+  },
+  {
+   "id": "thomas",
+   "number": 39,
+   "ref": "JHN 20:29",
+   "chapter": "JHN 20",
+   "title": {
+    "en": "Thomas believes",
+    "uk": "Хома вірить",
+    "pl": "Tomasz uwierzył",
+    "ru": "Фома верит",
+    "fr": "Thomas croit",
+    "de": "Thomas glaubt",
+    "es": "Tomás cree",
+    "pt": "Tomé crê"
+   },
+   "place": {
+    "en": "Jerusalem",
+    "uk": "Єрусалим",
+    "pl": "Jerozolima",
+    "ru": "Иерусалим",
+    "fr": "Jérusalem",
+    "de": "Jerusalem",
+    "es": "Jerusalén",
+    "pt": "Jerusalém"
+   },
+   "lines": {
+    "en": [
+     "The risen Jesus came to his disciples behind locked doors and said: peace be with you.",
+     "Thomas was not there, and he said he would not believe unless he touched the wounds.",
+     "Eight days later Jesus came again and invited Thomas to touch his hands and his side.",
+     "Thomas answered: my Lord and my God. Jesus called blessed those who have not seen and yet believe."
+    ],
+    "uk": [
+     "Воскреслий Ісус прийшов до учнів крізь замкнені двері й сказав: «Мир вам».",
+     "Хоми там не було, і він сказав, що не повірить, поки не доторкнеться до ран.",
+     "Через вісім днів Ісус прийшов знову й запросив Хому доторкнутися до Його рук і боку.",
+     "Хома відповів: «Господь мій і Бог мій». Ісус назвав блаженними тих, хто не бачив, а повірив."
+    ],
+    "pl": [
+     "Zmartwychwstały Jezus przyszedł do uczniów przez zamknięte drzwi i powiedział: „Pokój wam”.",
+     "Tomasza tam nie było i powiedział, że nie uwierzy, dopóki nie dotknie ran.",
+     "Osiem dni później Jezus przyszedł znowu i zaprosił Tomasza, by dotknął Jego rąk i boku.",
+     "Tomasz odpowiedział: „Pan mój i Bóg mój”. Jezus nazwał błogosławionymi tych, którzy nie widzieli, a uwierzyli."
+    ],
+    "ru": [
+     "Воскресший Иисус пришёл к ученикам, когда двери были заперты, и сказал: мир вам.",
+     "Фомы с ними не было, и он сказал, что не поверит, пока не коснётся ран.",
+     "Через восемь дней Иисус пришёл снова и предложил Фоме коснуться его рук и бока.",
+     "Фома ответил: Господь мой и Бог мой. Иисус назвал блаженными тех, кто не видел и уверовал."
+    ],
+    "fr": [
+     "Jésus ressuscité vint vers ses disciples, les portes étant verrouillées, et dit : la paix soit avec vous.",
+     "Thomas n’était pas là, et il dit qu’il ne croirait pas s’il ne touchait pas les plaies.",
+     "Huit jours plus tard, Jésus vint de nouveau et invita Thomas à toucher ses mains et son côté.",
+     "Thomas répondit : mon Seigneur et mon Dieu. Jésus dit heureux ceux qui n’ont pas vu et qui croient."
+    ],
+    "de": [
+     "Der auferstandene Jesus kam zu seinen Jüngern durch verschlossene Türen und sagte: Friede sei mit euch.",
+     "Thomas war nicht dabei, und er sagte, er werde nicht glauben, wenn er die Wunden nicht berühre.",
+     "Acht Tage später kam Jesus wieder und lud Thomas ein, seine Hände und seine Seite zu berühren.",
+     "Thomas antwortete: Mein Herr und mein Gott. Jesus nannte die selig, die nicht sehen und doch glauben."
+    ],
+    "es": [
+     "Jesús resucitado se presentó a sus discípulos con las puertas cerradas y dijo: la paz sea con ustedes.",
+     "Tomás no estaba allí, y dijo que no creería si no tocaba las heridas.",
+     "Ocho días después Jesús volvió y invitó a Tomás a tocar sus manos y su costado.",
+     "Tomás respondió: Señor mío y Dios mío. Jesús llamó bienaventurados a los que no han visto y sin embargo creen."
+    ],
+    "pt": [
+     "Jesus ressuscitado foi até seus discípulos, de portas trancadas, e disse: a paz esteja com vocês.",
+     "Tomé não estava lá e disse que não creria se não tocasse as feridas.",
+     "Oito dias depois, Jesus veio de novo e convidou Tomé a tocar suas mãos e seu lado.",
+     "Tomé respondeu: meu Senhor e meu Deus. Jesus chamou de bem-aventurados os que não viram e creram."
+    ]
+   },
+   "question": {
+    "en": "What doubt would you honestly bring to Jesus?",
+    "uk": "Із яким сумнівом вам хотілося б щиро прийти до Ісуса?",
+    "pl": "Z jaką wątpliwością możesz szczerze przyjść do Jezusa?",
+    "ru": "Какое сомнение вы можете честно принести Иисусу?",
+    "fr": "Quel doute apporteriez-vous en toute sincérité à Jésus ?",
+    "de": "Welchen Zweifel würdest du ehrlich zu Jesus bringen?",
+    "es": "¿Qué duda le llevarías con sinceridad a Jesús?",
+    "pt": "Que dúvida você levaria com sinceridade a Jesus?"
+   }
+  },
+  {
+   "id": "ascension",
+   "number": 40,
+   "ref": "LUK 24:50",
+   "chapter": "LUK 24",
+   "title": {
+    "en": "He blessed them and ascended",
+    "uk": "Він поблагословив їх і вознісся",
+    "pl": "Pobłogosławił ich i wstąpił do nieba",
+    "ru": "Он благословил их и вознёсся",
+    "fr": "Il les bénit et monta au ciel",
+    "de": "Er segnete sie und fuhr auf",
+    "es": "Los bendijo y subió al cielo",
+    "pt": "Ele os abençoou e subiu ao céu"
+   },
+   "place": {
+    "en": "Bethany",
+    "uk": "Віфанія",
+    "pl": "Betania",
+    "ru": "Вифания",
+    "fr": "Béthanie",
+    "de": "Betanien",
+    "es": "Betania",
+    "pt": "Betânia"
+   },
+   "lines": {
+    "en": [
+     "The risen Jesus appeared to his disciples and opened their minds to understand the Scriptures.",
+     "He promised them power from on high and sent them to tell all nations about repentance and forgiveness.",
+     "He led them out as far as Bethany, lifted up his hands and blessed them.",
+     "While he blessed them, he was carried up into heaven, and they returned to Jerusalem with great joy."
+    ],
+    "uk": [
+     "Воскреслий Ісус з’явився Своїм учням і відкрив їм розум, щоб розуміти Писання.",
+     "Він пообіцяв їм силу з висоти й послав їх сповістити всім народам покаяння та прощення.",
+     "Він вивів їх аж до Віфанії, підняв руки й поблагословив їх.",
+     "Коли Він благословляв їх, Його було піднесено на небо, а вони з великою радістю повернулися до Єрусалима."
+    ],
+    "pl": [
+     "Zmartwychwstały Jezus ukazał się uczniom i otworzył ich umysły, by rozumieli Pisma.",
+     "Obiecał im moc z wysoka i posłał ich, by opowiedzieli wszystkim narodom o nawróceniu i odpuszczeniu grzechów.",
+     "Wyprowadził ich aż do Betanii, podniósł ręce i pobłogosławił ich.",
+     "Gdy ich błogosławił, został uniesiony do nieba, a oni wrócili do Jerozolimy z wielką radością."
+    ],
+    "ru": [
+     "Воскресший Иисус явился ученикам и открыл им ум к разумению Писаний.",
+     "Он обещал им силу свыше и послал их возвестить всем народам покаяние и прощение.",
+     "Он вывел их до Вифании, поднял руки и благословил их.",
+     "Благословляя их, он был вознесён на небо, а они с великой радостью вернулись в Иерусалим."
+    ],
+    "fr": [
+     "Jésus ressuscité apparut à ses disciples et leur ouvrit l’intelligence pour comprendre les Écritures.",
+     "Il leur promit une puissance venue d’en haut et les envoya annoncer à toutes les nations la conversion et le pardon.",
+     "Il les conduisit jusqu’à Béthanie, leva les mains et les bénit.",
+     "Pendant qu’il les bénissait, il fut enlevé au ciel, et ils retournèrent à Jérusalem avec une grande joie."
+    ],
+    "de": [
+     "Der auferstandene Jesus erschien seinen Jüngern und öffnete ihnen den Sinn für das Verständnis der Schrift.",
+     "Er versprach ihnen Kraft aus der Höhe und sandte sie, allen Völkern von Umkehr und Vergebung zu erzählen.",
+     "Er führte sie hinaus bis nach Betanien, erhob seine Hände und segnete sie.",
+     "Während er sie segnete, wurde er in den Himmel emporgehoben, und sie kehrten voll großer Freude nach Jerusalem zurück."
+    ],
+    "es": [
+     "Jesús resucitado se apareció a sus discípulos y les abrió la mente para entender las Escrituras.",
+     "Les prometió poder de lo alto y los envió a anunciar a todas las naciones el arrepentimiento y el perdón.",
+     "Los llevó hasta Betania, levantó las manos y los bendijo.",
+     "Mientras los bendecía, fue elevado al cielo, y ellos volvieron a Jerusalén con gran alegría."
+    ],
+    "pt": [
+     "Jesus ressuscitado apareceu aos discípulos e abriu a mente deles para entenderem as Escrituras.",
+     "Prometeu-lhes poder do alto e os enviou a anunciar a todas as nações o arrependimento e o perdão.",
+     "Levou-os até Betânia, ergueu as mãos e os abençoou.",
+     "Enquanto os abençoava, foi elevado ao céu, e eles voltaram a Jerusalém com grande alegria."
+    ]
+   },
+   "question": {
+    "en": "Jesus promised to be with us always. Where do you need to remember that today?",
+    "uk": "Ісус пообіцяв бути з нами завжди. Де вам сьогодні потрібно про це пам’ятати?",
+    "pl": "Jezus obiecał być z nami zawsze. Gdzie dziś potrzebujesz o tym pamiętać?",
+    "ru": "Иисус обещал быть с нами всегда. Где вам сегодня нужно об этом вспомнить?",
+    "fr": "Jésus a promis d’être avec nous toujours. Où avez-vous besoin de vous en souvenir aujourd’hui ?",
+    "de": "Jesus hat versprochen, immer bei uns zu sein. Wo musst du dich heute daran erinnern?",
+    "es": "Jesús prometió estar con nosotros siempre. ¿Dónde necesitas recordarlo hoy?",
+    "pt": "Jesus prometeu estar conosco para sempre. Onde você precisa se lembrar disso hoje?"
+   }
+  }
+ ]
+}
