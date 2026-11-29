@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><script>
+const q = new URLSearchParams(location.search);
+localStorage.clear();
+const set = (k, v) => localStorage.setItem('flutter.' + k, JSON.stringify(v));
+set('streak.activeDates', ['2026-11-23', '2026-11-24', '2026-11-26']);
+set('path.completedDayIds', Array.from({length: 11}, (_, i) => 'walk-' + String(i + 1).padStart(2, '0')));
+set('appearance.palette', q.get('palette') || 'rubricRed');
+set('appearance.themeMode', q.get('mode') || 'light');
+document.write('<style>html,body{margin:0;background:#888}</style><iframe src="index.html#/puzzle" style="width:390px;height:844px;border:0;display:block"></iframe>');
+</script>

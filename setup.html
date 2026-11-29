@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><script>
+const q = new URLSearchParams(location.search);
+localStorage.clear();
+const set = (k, v) => localStorage.setItem('flutter.' + k, JSON.stringify(v));
+const days = ['2026-11-23', '2026-11-24', '2026-11-26', '2026-11-27'];
+if (q.get('solved')) { set('puzzle.solvedDates', ['2026-11-28']); days.push('2026-11-28'); }
+set('streak.activeDates', days);
+set('path.completedDayIds', Array.from({length: 11}, (_, i) => 'walk-' + String(i + 1).padStart(2, '0')));
+set('appearance.palette', q.get('palette') || 'rubricRed');
+set('appearance.themeMode', q.get('mode') || 'light');
+document.write('<style>html,body{margin:0;background:#888}</style><iframe src="index.html' + (q.get('tab') ? '#/' + q.get('tab') : '') + '" style="width:390px;height:' + (q.get('h') || 844) + 'px;border:0;display:block"></iframe>');
+</script>
